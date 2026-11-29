@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-11-29T01:21:14+00:00",
+  "generated": "2026-11-29T13:28:31+00:00",
   "first_run": false,
-  "total_fetched": 16785,
+  "total_fetched": 16773,
   "boards_ok": 139,
   "boards": [
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 197,
+    "count": 198,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 41,
+    "count": 40,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1719,
+    "count": 1712,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 546,
+    "count": 545,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 544,
+    "count": 543,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 636,
+    "count": 634,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 410,
+    "count": 409,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 15373,
-   "older than max_age_days": 76,
+   "role keywords not matched": 15361,
+   "older than max_age_days": 77,
    "location not wanted": 564,
    "excluded title word (e.g. senior/manager)": 732,
-   "asks for more experience than max_years_experience": 23
+   "asks for more experience than max_years_experience": 22
   },
   "notes": [],
   "keywords": [
@@ -1538,11 +1538,10 @@
    "department": "Engineering",
    "employment_type": "Full time",
    "seniority": "",
-   "score": 80,
+   "score": 77,
    "reasons": [
     "title: frontend",
     "location: india",
-    "posted in last 3 days",
     "skills: typescript, react, llm"
    ],
    "flags": [],
@@ -1557,7 +1556,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "track_scores": {
-    "software": 69
+    "software": 64
    }
   },
   {
@@ -1697,42 +1696,6 @@
    }
   },
   {
-   "uid": "lever:fampay:cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "source": "lever",
-   "company": "Fampay",
-   "title": "Backend Engineering Intern",
-   "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "apply_url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc/apply",
-   "location": "Bengaluru",
-   "remote": false,
-   "posted": "2026-11-26T08:54:58.286000+00:00",
-   "department": "Engineering",
-   "employment_type": "Intern",
-   "seniority": "",
-   "score": 62,
-   "reasons": [
-    "title: backend",
-    "location: bengaluru",
-    "posted in last 3 days"
-   ],
-   "flags": [
-    "may require a CS/IT degree"
-   ],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 75,
-   "llm_reason": "Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
-   "snippet": "About this Role\n\nWe've got your back if you've got ours!\n\nWe take our internship program very seriously and hope to get our future team members from among our interns. You can take up as challenging a work as you are capable of. Our backend team is very strong, and you will get to learn a lot while helping us advance our backend systems.\n\nWe are looking for interns of the 1st order, those who get ",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
-   "track_scores": {
-    "software": 50
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000161732674",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1768,6 +1731,41 @@
    }
   },
   {
+   "uid": "lever:fampay:cf014ef0-218a-4041-a238-ff91c7b9a5bc",
+   "source": "lever",
+   "company": "Fampay",
+   "title": "Backend Engineering Intern",
+   "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
+   "apply_url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc/apply",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted": "2026-11-26T08:54:58.286000+00:00",
+   "department": "Engineering",
+   "employment_type": "Intern",
+   "seniority": "",
+   "score": 60,
+   "reasons": [
+    "title: backend",
+    "location: bengaluru"
+   ],
+   "flags": [
+    "may require a CS/IT degree"
+   ],
+   "min_years": null,
+   "is_new": false,
+   "first_seen": "2026-11-26T13:57:50+00:00",
+   "llm_score": 75,
+   "llm_reason": "Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
+   "snippet": "About this Role\n\nWe've got your back if you've got ours!\n\nWe take our internship program very seriously and hope to get our future team members from among our interns. You can take up as challenging a work as you are capable of. Our backend team is very strong, and you will get to learn a lot while helping us advance our backend systems.\n\nWe are looking for interns of the 1st order, those who get ",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
+   "track_scores": {
+    "software": 45
+   }
+  },
+  {
    "uid": "greenhouse:razorpaysoftwareprivatelimited:4757678005",
    "source": "greenhouse",
    "company": "Razorpay Software Private Limited",
@@ -1780,11 +1778,10 @@
    "department": "Banking Alliances",
    "employment_type": "",
    "seniority": "",
-   "score": 44,
+   "score": 42,
    "reasons": [
     "title: business operations",
     "location: bengaluru",
-    "posted in last 3 days",
     "no experience required",
     "mentions freshers"
    ],
@@ -1802,7 +1799,7 @@
    "resume": "icic_1.pdf",
    "resume_reason": "AI pick: The role is for a Customer Support Executive in fintech, which is a lower fit for an analytical and strategy-focused B.Tech graduate targeting business analyst or consulting roles.",
    "track_scores": {
-    "analyst": 43
+    "analyst": 38
    }
   },
   {
@@ -2008,45 +2005,6 @@
    }
   },
   {
-   "uid": "greenhouse:rubrik:8413157",
-   "source": "greenhouse",
-   "company": "Rubrik Job Board",
-   "title": "Software Engineer (UI) - Winter Intern",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "location": "Bangalore",
-   "remote": null,
-   "posted": "2026-11-26T08:53:02+00:00",
-   "department": "Engineering",
-   "employment_type": "",
-   "seniority": "",
-   "score": 30,
-   "reasons": [
-    "title: software engineer",
-    "location: bangalore",
-    "posted in last 3 days",
-    "open to 2027 batch",
-    "skills: javascript, typescript, react, html, css"
-   ],
-   "flags": [
-    "asks for CGPA 8+ (resume shows 7.64)",
-    "may require a CS/IT degree"
-   ],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 0,
-   "llm_reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "snippet": "About Company\nRubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with genera",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "track_scores": {
-    "software": 60
-   }
-  },
-  {
    "uid": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
    "source": "lever",
    "company": "Mindtickle",
@@ -2078,6 +2036,44 @@
    "resume_reason": "AI pick: The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "track_scores": {
     "software": 58
+   }
+  },
+  {
+   "uid": "greenhouse:rubrik:8413157",
+   "source": "greenhouse",
+   "company": "Rubrik Job Board",
+   "title": "Software Engineer (UI) - Winter Intern",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+   "location": "Bangalore",
+   "remote": null,
+   "posted": "2026-11-26T08:53:02+00:00",
+   "department": "Engineering",
+   "employment_type": "",
+   "seniority": "",
+   "score": 28,
+   "reasons": [
+    "title: software engineer",
+    "location: bangalore",
+    "open to 2027 batch",
+    "skills: javascript, typescript, react, html, css"
+   ],
+   "flags": [
+    "asks for CGPA 8+ (resume shows 7.64)",
+    "may require a CS/IT degree"
+   ],
+   "min_years": null,
+   "is_new": false,
+   "first_seen": "2026-11-26T13:57:50+00:00",
+   "llm_score": 0,
+   "llm_reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
+   "snippet": "About Company\nRubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with genera",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
+   "track_scores": {
+    "software": 55
    }
   }
  ]
