@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-11-29T22:42:16+00:00",
+  "generated": "2026-11-30T08:34:27+00:00",
   "first_run": false,
-  "total_fetched": 16759,
-  "boards_ok": 139,
+  "total_fetched": 16692,
+  "boards_ok": 138,
   "boards": [
    {
     "source": "ashby",
@@ -24,7 +24,7 @@
     "source": "ashby",
     "slug": "cursor",
     "company": "Cursor",
-    "count": 87,
+    "count": 86,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 32,
+    "count": 31,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 44,
+    "count": 45,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 198,
+    "count": 199,
     "error": ""
    },
    {
@@ -276,7 +276,7 @@
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 63,
+    "count": 64,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 360,
+    "count": 358,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 23,
+    "count": 21,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 238,
+    "count": 237,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 154,
+    "count": 152,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 114,
+    "count": 113,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 78,
+    "count": 77,
     "error": ""
    },
    {
@@ -584,7 +584,7 @@
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 13,
+    "count": 12,
     "error": ""
    },
    {
@@ -632,9 +632,9 @@
    {
     "source": "lever",
     "slug": "hotstar",
-    "company": "Hotstar",
+    "company": "",
     "count": 0,
-    "error": ""
+    "error": "board not found (check the company slug)"
    },
    {
     "source": "lever",
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 63,
+    "count": 60,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 198,
+    "count": 196,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 423,
+    "count": 421,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1707,
+    "count": 1673,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 543,
+    "count": 539,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 537,
+    "count": 531,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 634,
+    "count": 630,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 411,
+    "count": 416,
     "error": ""
    },
    {
@@ -1109,7 +1109,7 @@
     "source": "smartrecruiters",
     "slug": "servicenow",
     "company": "ServiceNow",
-    "count": 968,
+    "count": 967,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 430,
+    "count": 427,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 100,
+    "count": 99,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 333,
+    "count": 335,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 364,
+    "count": 358,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 15348,
-   "location not wanted": 565,
+   "role keywords not matched": 15288,
+   "location not wanted": 560,
    "excluded title word (e.g. senior/manager)": 730,
-   "older than max_age_days": 77,
-   "asks for more experience than max_years_experience": 22
+   "older than max_age_days": 76,
+   "asks for more experience than max_years_experience": 23
   },
   "notes": [],
   "keywords": [
@@ -1491,41 +1491,6 @@
  },
  "jobs": [
   {
-   "uid": "lever:meesho:73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "source": "lever",
-   "company": "Meesho",
-   "title": "Software Engineer I - Backend  (Kirana Club)",
-   "url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
-   "apply_url": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702/apply",
-   "location": "Bangalore, Karnataka",
-   "remote": false,
-   "posted": "2026-11-18T11:54:54.336000+00:00",
-   "department": "All teams",
-   "employment_type": "Full Time Employee",
-   "seniority": "",
-   "score": 81,
-   "reasons": [
-    "title: software engineer, backend",
-    "location: bangalore",
-    "asks ≤1 yrs",
-    "skills: typescript, react, next.js, sql"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-27T13:56:09+00:00",
-   "llm_score": 85,
-   "llm_reason": "The role perfectly aligns with the candidate's full-stack project experience and AI-integration skills, though the candidate is slightly under the 1-year experience requirement.",
-   "snippet": "About the Team\nWe're a small engineering team, so scope is wide and ownership is real. You'll ship to production in your first week, and every\nweek after that.\nEvery engineering role here is back-end-leaning fullstack. Most of your time goes into services, data models and APIs, but you\nown your work all the way to the screen — and the screen should look like someone cared. If frontend hasn't been ",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The role perfectly aligns with the candidate's full-stack project experience and AI-integration skills, though the candidate is slightly under the 1-year experience requirement.",
-   "track_scores": {
-    "software": 77
-   }
-  },
-  {
    "uid": "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638",
    "source": "ashby",
    "company": "Atlan",
@@ -1557,6 +1522,41 @@
    "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "track_scores": {
     "software": 64
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000164220669",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "IN_RBAI_Project Coordinator and Full stack developer_IN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
+   "location": "Bengaluru, KA, India",
+   "remote": false,
+   "posted": "2026-11-30T03:46:17.540000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 70,
+   "reasons": [
+    "title: full stack",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-11-30T08:34:27+00:00",
+   "llm_score": 75,
+   "llm_reason": "The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
+   "track_scores": {
+    "software": 65
    }
   },
   {
@@ -1731,78 +1731,6 @@
    }
   },
   {
-   "uid": "lever:fampay:cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "source": "lever",
-   "company": "Fampay",
-   "title": "Backend Engineering Intern",
-   "url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc",
-   "apply_url": "https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc/apply",
-   "location": "Bengaluru",
-   "remote": false,
-   "posted": "2026-11-26T08:54:58.286000+00:00",
-   "department": "Engineering",
-   "employment_type": "Intern",
-   "seniority": "",
-   "score": 60,
-   "reasons": [
-    "title: backend",
-    "location: bengaluru"
-   ],
-   "flags": [
-    "may require a CS/IT degree"
-   ],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 75,
-   "llm_reason": "Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
-   "snippet": "About this Role\n\nWe've got your back if you've got ours!\n\nWe take our internship program very seriously and hope to get our future team members from among our interns. You can take up as challenging a work as you are capable of. Our backend team is very strong, and you will get to learn a lot while helping us advance our backend systems.\n\nWe are looking for interns of the 1st order, those who get ",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: Strong full-stack and backend project background fits the startup internship, though CS degree preference and Python/Go requirements are gaps.",
-   "track_scores": {
-    "software": 45
-   }
-  },
-  {
-   "uid": "greenhouse:razorpaysoftwareprivatelimited:4757678005",
-   "source": "greenhouse",
-   "company": "Razorpay Software Private Limited",
-   "title": "Associate, Business Operations",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005",
-   "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005",
-   "location": "Bengaluru",
-   "remote": null,
-   "posted": "2026-11-26T06:04:36+00:00",
-   "department": "Banking Alliances",
-   "employment_type": "",
-   "seniority": "",
-   "score": 42,
-   "reasons": [
-    "title: business operations",
-    "location: bengaluru",
-    "no experience required",
-    "mentions freshers"
-   ],
-   "flags": [
-    "asks for WhatsApp/Telegram contact"
-   ],
-   "min_years": 0,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 45,
-   "llm_reason": "The role is for a Customer Support Executive in fintech, which is a lower fit for an analytical and strategy-focused B.Tech graduate targeting business analyst or consulting roles.",
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, ",
-   "track": "analyst",
-   "track_label": "Analyst & Consulting",
-   "resume": "icic_1.pdf",
-   "resume_reason": "AI pick: The role is for a Customer Support Executive in fintech, which is a lower fit for an analytical and strategy-focused B.Tech graduate targeting business analyst or consulting roles.",
-   "track_scores": {
-    "analyst": 38
-   }
-  },
-  {
    "uid": "smartrecruiters:servicenow:744000163146999",
    "source": "smartrecruiters",
    "company": "ServiceNow",
@@ -1815,7 +1743,7 @@
    "department": "Engineering, Infrastructure and Operations",
    "employment_type": "Full-time",
    "seniority": "Not Applicable",
-   "score": 40,
+   "score": 38,
    "reasons": [
     "title: software engineer",
     "location: india"
@@ -1832,7 +1760,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The job requires Go and Kubernetes, which do not match the candidate's TypeScript and React full-stack stack.",
    "track_scores": {
-    "software": 55
+    "software": 50
    }
   },
   {
