@@ -1,10 +1,10 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-11-30T08:34:27+00:00",
+  "generated": "2026-12-01T02:21:52+00:00",
   "first_run": false,
-  "total_fetched": 16692,
-  "boards_ok": 138,
+  "total_fetched": 16633,
+  "boards_ok": 137,
   "boards": [
    {
     "source": "ashby",
@@ -23,9 +23,9 @@
    {
     "source": "ashby",
     "slug": "cursor",
-    "company": "Cursor",
-    "count": 86,
-    "error": ""
+    "company": "",
+    "count": 0,
+    "error": "board not found (check the company slug)"
    },
    {
     "source": "ashby",
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 150,
+    "count": 148,
     "error": ""
    },
    {
@@ -59,7 +59,7 @@
     "source": "ashby",
     "slug": "scaler",
     "company": "Scaler",
-    "count": 0,
+    "count": 1,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 31,
+    "count": 30,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 45,
+    "count": 44,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 257,
+    "count": 253,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 199,
+    "count": 203,
     "error": ""
    },
    {
@@ -178,21 +178,21 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 24,
+    "count": 22,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 54,
+    "count": 55,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 207,
+    "count": 210,
     "error": ""
    },
    {
@@ -227,7 +227,7 @@
     "source": "greenhouse",
     "slug": "glance",
     "company": "Glance",
-    "count": 21,
+    "count": 22,
     "error": ""
    },
    {
@@ -248,7 +248,7 @@
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 105,
+    "count": 107,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 151,
+    "count": 148,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 358,
+    "count": 362,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 200,
+    "count": 202,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 21,
+    "count": 22,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 237,
+    "count": 240,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 43,
+    "count": 44,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 87,
+    "count": 86,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 152,
+    "count": 153,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 113,
+    "count": 114,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 40,
+    "count": 38,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 11,
+    "count": 12,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 196,
+    "count": 198,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 421,
+    "count": 423,
     "error": ""
    },
    {
@@ -801,14 +801,14 @@
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 120,
+    "count": 121,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1673,
+    "count": 1665,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 595,
+    "count": 594,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 539,
+    "count": 532,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 275,
+    "count": 272,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 531,
+    "count": 539,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 630,
+    "count": 631,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 416,
+    "count": 417,
     "error": ""
    },
    {
@@ -1109,7 +1109,7 @@
     "source": "smartrecruiters",
     "slug": "servicenow",
     "company": "ServiceNow",
-    "count": 967,
+    "count": 965,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 427,
+    "count": 431,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 99,
+    "count": 103,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 335,
+    "count": 343,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 358,
+    "count": 362,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 174,
+    "count": 177,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 15288,
-   "location not wanted": 560,
-   "excluded title word (e.g. senior/manager)": 730,
-   "older than max_age_days": 76,
-   "asks for more experience than max_years_experience": 23
+   "role keywords not matched": 15235,
+   "location not wanted": 559,
+   "excluded title word (e.g. senior/manager)": 726,
+   "asks for more experience than max_years_experience": 23,
+   "older than max_age_days": 77
   },
   "notes": [],
   "keywords": [
@@ -1662,40 +1662,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000160600719",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Full Stack Developer",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160600719",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000160600719",
-   "location": "bangalore, , India",
-   "remote": false,
-   "posted": "2026-11-09T12:32:19.790000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 70,
-   "reasons": [
-    "title: full stack",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-09T18:52:01+00:00",
-   "llm_score": 85,
-   "llm_reason": "Bosch is a large-scale product company that values both robust full-stack capabilities and the technical depth shown in the project-focused resume.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: Bosch is a large-scale product company that values both robust full-stack capabilities and the technical depth shown in the project-focused resume.",
-   "track_scores": {
-    "software": 55
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000161732674",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1827,40 +1793,6 @@
    "track_label": "Software / Full-stack",
    "resume": "HCLTech_Resume.pdf",
    "resume_reason": "AI pick: The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
-   "track_scores": {
-    "software": 55
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000160603388",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Linux Infrastructure Automation Engineer (Ansible)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160603388",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000160603388",
-   "location": "bangalore, , India",
-   "remote": false,
-   "posted": "2026-11-09T12:36:32.831000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-09T18:52:01+00:00",
-   "llm_score": 20,
-   "llm_reason": "The candidate's profile is focused on full-stack web development, whereas this role requires specialized Linux infrastructure and Ansible automation skills.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The candidate's profile is focused on full-stack web development, whereas this role requires specialized Linux infrastructure and Ansible automation skills.",
    "track_scores": {
     "software": 55
    }
