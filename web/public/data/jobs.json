@@ -1,16 +1,16 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-02T21:39:23+00:00",
+  "generated": "2026-12-04T01:10:35+00:00",
   "first_run": false,
-  "total_fetched": 16624,
+  "total_fetched": 15642,
   "boards_ok": 137,
   "boards": [
    {
     "source": "ashby",
     "slug": "atlan",
     "company": "Atlan",
-    "count": 8,
+    "count": 9,
     "error": ""
    },
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 145,
+    "count": 143,
     "error": ""
    },
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 84,
+    "count": 83,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 35,
+    "count": 37,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 70,
+    "count": 67,
     "error": ""
    },
    {
@@ -143,21 +143,21 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 257,
+    "count": 262,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "colemanresearch",
     "company": "VISASQ/COLEMAN",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 202,
+    "count": 192,
     "error": ""
    },
    {
@@ -178,21 +178,21 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 17,
+    "count": 15,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 54,
+    "count": 51,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 218,
+    "count": 214,
     "error": ""
    },
    {
@@ -227,7 +227,7 @@
     "source": "greenhouse",
     "slug": "glance",
     "company": "Glance",
-    "count": 22,
+    "count": 21,
     "error": ""
    },
    {
@@ -248,7 +248,7 @@
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 109,
+    "count": 108,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 146,
+    "count": 144,
     "error": ""
    },
    {
@@ -283,7 +283,7 @@
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 220,
+    "count": 221,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 203,
+    "count": 204,
     "error": ""
    },
    {
@@ -395,7 +395,7 @@
     "source": "greenhouse",
     "slug": "project44",
     "company": "project44",
-    "count": 12,
+    "count": 13,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 23,
+    "count": 21,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 230,
+    "count": 229,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 43,
+    "count": 44,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 156,
+    "count": 157,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 110,
+    "count": 108,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 79,
+    "count": 80,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 38,
+    "count": 39,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 64,
+    "count": 62,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 37,
+    "count": 36,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 433,
+    "count": 425,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1662,
+    "count": 1635,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 597,
+    "count": 603,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 533,
+    "count": 524,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 274,
+    "count": 279,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 545,
+    "count": 549,
     "error": ""
    },
    {
@@ -983,7 +983,7 @@
     "source": "smartrecruiters",
     "slug": "ixigo",
     "company": "ixigo",
-    "count": 7,
+    "count": 8,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 626,
+    "count": 635,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 417,
+    "count": 426,
     "error": ""
    },
    {
@@ -1108,8 +1108,8 @@
    {
     "source": "smartrecruiters",
     "slug": "servicenow",
-    "company": "ServiceNow",
-    "count": 950,
+    "company": "servicenow",
+    "count": 0,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 437,
+    "count": 433,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 108,
+    "count": 107,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 347,
+    "count": 352,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 15236,
-   "asks for more experience than max_years_experience": 23,
-   "location not wanted": 559,
-   "older than max_age_days": 75,
-   "excluded title word (e.g. senior/manager)": 718
+   "asks for more experience than max_years_experience": 25,
+   "role keywords not matched": 14340,
+   "older than max_age_days": 76,
+   "location not wanted": 558,
+   "excluded title word (e.g. senior/manager)": 631
   },
   "notes": [],
   "keywords": [
@@ -1503,7 +1503,7 @@
    "department": "Engineering",
    "employment_type": "Full time",
    "seniority": "",
-   "score": 77,
+   "score": 74,
    "reasons": [
     "title: frontend",
     "location: india",
@@ -1521,40 +1521,40 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "track_scores": {
-    "software": 64
+    "software": 59
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000164220669",
+   "uid": "smartrecruiters:boschgroup:744000164960269",
    "source": "smartrecruiters",
    "company": "Bosch Group",
-   "title": "IN_RBAI_Project Coordinator and Full stack developer_IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
-   "location": "Bengaluru, KA, India",
+   "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
+   "location": "bengaluru, , India",
    "remote": false,
-   "posted": "2026-11-30T03:46:17.540000+00:00",
+   "posted": "2026-12-03T06:52:32.496000+00:00",
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
    "score": 70,
    "reasons": [
-    "title: full stack",
+    "title: data engineer",
     "location: india",
     "posted in last 3 days",
     "asks ≤1 yrs"
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-30T08:34:27+00:00",
+   "is_new": true,
+   "first_seen": "2026-12-04T01:10:35+00:00",
    "llm_score": 75,
-   "llm_reason": "The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
+   "llm_reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "snippet": "",
    "track": "software",
    "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "track_scores": {
     "software": 65
    }
@@ -1594,19 +1594,19 @@
    }
   },
   {
-   "uid": "smartrecruiters:sutherland:744000161998729",
+   "uid": "smartrecruiters:boschgroup:744000164220669",
    "source": "smartrecruiters",
-   "company": "Sutherland",
-   "title": "Software Full stack Developer",
-   "url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
-   "apply_url": "https://jobs.smartrecruiters.com/Sutherland/744000161998729",
+   "company": "Bosch Group",
+   "title": "IN_RBAI_Project Coordinator and Full stack developer_IN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
    "location": "Bengaluru, KA, India",
    "remote": false,
-   "posted": "2026-11-17T05:58:02.016000+00:00",
+   "posted": "2026-11-30T03:46:17.540000+00:00",
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 70,
+   "score": 68,
    "reasons": [
     "title: full stack",
     "location: india",
@@ -1615,16 +1615,16 @@
    "flags": [],
    "min_years": 1,
    "is_new": false,
-   "first_seen": "2026-11-17T13:31:59+00:00",
-   "llm_score": 85,
-   "llm_reason": "The role aligns perfectly with the candidate's full-stack expertise, and the product-focused resume highlights the necessary technical depth for a developer position.",
+   "first_seen": "2026-11-30T08:34:27+00:00",
+   "llm_score": 75,
+   "llm_reason": "The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
    "snippet": "",
    "track": "software",
    "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The role aligns perfectly with the candidate's full-stack expertise, and the product-focused resume highlights the necessary technical depth for a developer position.",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
    "track_scores": {
-    "software": 55
+    "software": 60
    }
   },
   {
@@ -1650,7 +1650,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-02T21:39:23+00:00",
    "llm_score": 65,
    "llm_reason": "The role aligns with the candidate's warehouse and inventory analytics experience, though it is a functional 'Key-user' role rather than a pure planning/analytics role.",
@@ -1685,7 +1685,7 @@
    ],
    "flags": [],
    "min_years": null,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-01T22:44:34+00:00",
    "llm_score": 65,
    "llm_reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
@@ -1697,39 +1697,6 @@
    "track_scores": {
     "analyst": 63,
     "supply_chain": 63
-   }
-  },
-  {
-   "uid": "smartrecruiters:servicenow:744000163146999",
-   "source": "smartrecruiters",
-   "company": "ServiceNow",
-   "title": "Software Engineer (Go & Kubernetes)",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999",
-   "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999",
-   "location": "Hyderabad, , India",
-   "remote": false,
-   "posted": "2026-11-23T06:52:12.027000+00:00",
-   "department": "Engineering, Infrastructure and Operations",
-   "employment_type": "Full-time",
-   "seniority": "Not Applicable",
-   "score": 38,
-   "reasons": [
-    "title: software engineer",
-    "location: india"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-23T14:46:36+00:00",
-   "llm_score": 25,
-   "llm_reason": "The job requires Go and Kubernetes, which do not match the candidate's TypeScript and React full-stack stack.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The job requires Go and Kubernetes, which do not match the candidate's TypeScript and React full-stack stack.",
-   "track_scores": {
-    "software": 50
    }
   },
   {
@@ -1868,44 +1835,6 @@
    }
   },
   {
-   "uid": "greenhouse:rubrik:8413157",
-   "source": "greenhouse",
-   "company": "Rubrik Job Board",
-   "title": "Software Engineer (UI) - Winter Intern",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "location": "Bangalore",
-   "remote": null,
-   "posted": "2026-11-26T08:53:02+00:00",
-   "department": "Engineering",
-   "employment_type": "",
-   "seniority": "",
-   "score": 28,
-   "reasons": [
-    "title: software engineer",
-    "location: bangalore",
-    "open to 2027 batch",
-    "skills: javascript, typescript, react, html, css"
-   ],
-   "flags": [
-    "asks for CGPA 8+ (resume shows 7.64)",
-    "may require a CS/IT degree"
-   ],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 0,
-   "llm_reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "snippet": "About Company\nRubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with genera",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "track_scores": {
-    "software": 55
-   }
-  },
-  {
    "uid": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
    "source": "lever",
    "company": "Mindtickle",
@@ -1937,6 +1866,44 @@
    "resume_reason": "AI pick: The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "track_scores": {
     "software": 53
+   }
+  },
+  {
+   "uid": "greenhouse:rubrik:8413157",
+   "source": "greenhouse",
+   "company": "Rubrik Job Board",
+   "title": "Software Engineer (UI) - Winter Intern",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+   "location": "Bangalore",
+   "remote": null,
+   "posted": "2026-11-26T08:53:02+00:00",
+   "department": "Engineering",
+   "employment_type": "",
+   "seniority": "",
+   "score": 25,
+   "reasons": [
+    "title: software engineer",
+    "location: bangalore",
+    "open to 2027 batch",
+    "skills: javascript, typescript, react, html, css"
+   ],
+   "flags": [
+    "asks for CGPA 8+ (resume shows 7.64)",
+    "may require a CS/IT degree"
+   ],
+   "min_years": null,
+   "is_new": false,
+   "first_seen": "2026-11-26T13:57:50+00:00",
+   "llm_score": 0,
+   "llm_reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
+   "snippet": "About Company\nRubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with genera",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
+   "track_scores": {
+    "software": 50
    }
   }
  ]
