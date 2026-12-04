@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-04T01:10:35+00:00",
+  "generated": "2026-12-04T13:54:30+00:00",
   "first_run": false,
-  "total_fetched": 15642,
+  "total_fetched": 15611,
   "boards_ok": 137,
   "boards": [
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 37,
+    "count": 39,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 43,
+    "count": 44,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 262,
+    "count": 264,
     "error": ""
    },
    {
@@ -185,14 +185,14 @@
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 51,
+    "count": 50,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 214,
+    "count": 210,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 144,
+    "count": 143,
     "error": ""
    },
    {
@@ -283,7 +283,7 @@
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 221,
+    "count": 222,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 367,
+    "count": 365,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 204,
+    "count": 205,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 21,
+    "count": 16,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 229,
+    "count": 227,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 80,
+    "count": 92,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 157,
+    "count": 155,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 108,
+    "count": 106,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 80,
+    "count": 81,
     "error": ""
    },
    {
@@ -584,7 +584,7 @@
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 12,
+    "count": 11,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 62,
+    "count": 60,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 188,
+    "count": 182,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 36,
+    "count": 37,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 425,
+    "count": 427,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1635,
+    "count": 1614,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 524,
+    "count": 521,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 635,
+    "count": 627,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 426,
+    "count": 420,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 433,
+    "count": 436,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 107,
+    "count": 106,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 352,
+    "count": 360,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 371,
+    "count": 372,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 170,
+    "count": 171,
     "error": ""
    },
    {
@@ -1345,10 +1345,10 @@
    }
   ],
   "drops": {
-   "asks for more experience than max_years_experience": 25,
-   "role keywords not matched": 14340,
-   "older than max_age_days": 76,
-   "location not wanted": 558,
+   "role keywords not matched": 14316,
+   "older than max_age_days": 75,
+   "location not wanted": 553,
+   "asks for more experience than max_years_experience": 23,
    "excluded title word (e.g. senior/manager)": 631
   },
   "notes": [],
@@ -1522,6 +1522,41 @@
    "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "track_scores": {
     "software": 59
+   }
+  },
+  {
+   "uid": "smartrecruiters:sutherland:744000165209855",
+   "source": "smartrecruiters",
+   "company": "Sutherland",
+   "title": "Software Engineer Development",
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+   "apply_url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+   "location": "Bengaluru, KA, India",
+   "remote": false,
+   "posted": "2026-12-04T10:46:22.590000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 70,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-04T13:54:30+00:00",
+   "llm_score": 75,
+   "llm_reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
+   "track_scores": {
+    "software": 65
    }
   },
   {
