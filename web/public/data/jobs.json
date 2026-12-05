@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-05T07:56:22+00:00",
+  "generated": "2026-12-05T17:16:13+00:00",
   "first_run": false,
-  "total_fetched": 15602,
+  "total_fetched": 15606,
   "boards_ok": 137,
   "boards": [
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1615,
+    "count": 1618,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 628,
+    "count": 627,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 426,
+    "count": 427,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 378,
+    "count": 379,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14304,
+   "role keywords not matched": 14307,
    "older than max_age_days": 75,
    "location not wanted": 555,
    "asks for more experience than max_years_experience": 23,
-   "excluded title word (e.g. senior/manager)": 632
+   "excluded title word (e.g. senior/manager)": 633
   },
   "notes": [],
   "keywords": [
@@ -1546,7 +1546,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-04T13:54:30+00:00",
    "llm_score": 75,
    "llm_reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
@@ -1675,11 +1675,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 66,
+   "score": 64,
    "reasons": [
     "title: warehouse",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs",
     "skills: warehouse"
    ],
@@ -1695,7 +1694,7 @@
    "resume": "Supply_chain.pdf",
    "resume_reason": "AI pick: The role aligns with the candidate's warehouse and inventory analytics experience, though it is a functional 'Key-user' role rather than a pure planning/analytics role.",
    "track_scores": {
-    "supply_chain": 68
+    "supply_chain": 63
    }
   },
   {
