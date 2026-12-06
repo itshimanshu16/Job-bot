@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-06T01:44:49+00:00",
+  "generated": "2026-12-06T13:36:36+00:00",
   "first_run": false,
-  "total_fetched": 15587,
+  "total_fetched": 15577,
   "boards_ok": 137,
   "boards": [
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 360,
+    "count": 358,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 423,
+    "count": 422,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1600,
+    "count": 1598,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 627,
+    "count": 625,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 426,
+    "count": 424,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 437,
+    "count": 438,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 379,
+    "count": 377,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14287,
+   "role keywords not matched": 14279,
    "older than max_age_days": 75,
    "location not wanted": 555,
    "asks for more experience than max_years_experience": 23,
-   "excluded title word (e.g. senior/manager)": 634
+   "excluded title word (e.g. senior/manager)": 632
   },
   "notes": [],
   "keywords": [
@@ -1560,41 +1560,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000164960269",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-03T06:52:32.496000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 70,
-   "reasons": [
-    "title: data engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-04T01:10:35+00:00",
-   "llm_score": 75,
-   "llm_reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000162221730",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1626,6 +1591,40 @@
    "resume_reason": "AI pick: The candidate's specific experience with demand forecasting models and inventory segmentation aligns perfectly with the core responsibilities of a Demand Planner role.",
    "track_scores": {
     "supply_chain": 55
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000164960269",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164960269",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-03T06:52:32.496000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 68,
+   "reasons": [
+    "title: data engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-04T01:10:35+00:00",
+   "llm_score": 75,
+   "llm_reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
+   "track_scores": {
+    "software": 60
    }
   },
   {
