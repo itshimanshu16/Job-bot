@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-06T22:48:39+00:00",
+  "generated": "2026-12-07T08:24:27+00:00",
   "first_run": false,
-  "total_fetched": 15566,
+  "total_fetched": 15529,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 143,
+    "count": 142,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 39,
+    "count": 38,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 65,
+    "count": 66,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 192,
+    "count": 190,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 214,
+    "count": 215,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 206,
+    "count": 207,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 16,
+    "count": 13,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 230,
+    "count": 231,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 152,
+    "count": 154,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 103,
+    "count": 102,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 184,
+    "count": 185,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 422,
+    "count": 415,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1595,
+    "count": 1579,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 520,
+    "count": 513,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 279,
+    "count": 278,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 547,
+    "count": 546,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 625,
+    "count": 626,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 421,
+    "count": 420,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 109,
+    "count": 112,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 357,
+    "count": 356,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 377,
+    "count": 372,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 171,
+    "count": 170,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14268,
-   "older than max_age_days": 75,
-   "location not wanted": 555,
+   "role keywords not matched": 14232,
+   "location not wanted": 558,
    "asks for more experience than max_years_experience": 23,
-   "excluded title word (e.g. senior/manager)": 632
+   "older than max_age_days": 74,
+   "excluded title word (e.g. senior/manager)": 630
   },
   "notes": [],
   "keywords": [
@@ -1623,40 +1623,6 @@
    "track_label": "Software / Full-stack",
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
-   "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000164220669",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "IN_RBAI_Project Coordinator and Full stack developer_IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164220669",
-   "location": "Bengaluru, KA, India",
-   "remote": false,
-   "posted": "2026-11-30T03:46:17.540000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 68,
-   "reasons": [
-    "title: full stack",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-30T08:34:27+00:00",
-   "llm_score": 75,
-   "llm_reason": "The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The role combines project coordination with full-stack development, making the HCLTech resume's focus on AI/LLM integration and data collection most relevant for a large-scale industrial environment like Bosch.",
    "track_scores": {
     "software": 60
    }

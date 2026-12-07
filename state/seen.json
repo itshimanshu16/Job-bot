@@ -1,7 +1,7 @@
 {
  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -55,7 +55,7 @@
  },
  "greenhouse:guidepoint:8959578002": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The job requires 4+ years of deep fundamental analyst experience in private equity or credit research, making it unsuitable for a fresher.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
@@ -217,7 +217,7 @@
  },
  "greenhouse:rubrik:8349847": {
   "first_seen": "2026-11-17T02:57:52+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The candidate lacks the required Golang, PKI, and identity protocol expertise, making this a poor fit for a specialized security-focused role.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -235,7 +235,7 @@
  },
  "greenhouse:rubrik:8413157": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -307,7 +307,7 @@
  },
  "greenhouse:worldquant:4730267006": {
   "first_seen": "2026-12-01T22:44:34+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "resume": "icic_1.pdf",
@@ -415,7 +415,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -865,7 +865,7 @@
  },
  "smartrecruiters:boschgroup:744000162221730": {
   "first_seen": "2026-11-18T07:37:06+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The candidate's specific experience with demand forecasting models and inventory segmentation aligns perfectly with the core responsibilities of a Demand Planner role.",
    "resume": "Supply_chain.pdf",
@@ -883,7 +883,7 @@
  },
  "smartrecruiters:boschgroup:744000162442879": {
   "first_seen": "2026-11-19T13:20:00+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
    "resume": "HCLTech_Resume.pdf",
@@ -901,7 +901,7 @@
  },
  "smartrecruiters:boschgroup:744000162443139": {
   "first_seen": "2026-11-19T13:20:00+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
    "resume": "HCLTech_Resume.pdf",
@@ -937,7 +937,7 @@
  },
  "smartrecruiters:boschgroup:744000164807079": {
   "first_seen": "2026-12-02T21:39:23+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's warehouse and inventory analytics experience, though it is a functional 'Key-user' role rather than a pure planning/analytics role.",
    "resume": "Supply_chain.pdf",
@@ -955,7 +955,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -1333,7 +1333,7 @@
  },
  "smartrecruiters:sutherland:744000165209855": {
   "first_seen": "2026-12-04T13:54:30+00:00",
-  "last_seen": "2026-12-06T22:48:39+00:00",
+  "last_seen": "2026-12-07T08:24:27+00:00",
   "llm": {
    "reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
    "resume": "HCLTech_Resume.pdf",
