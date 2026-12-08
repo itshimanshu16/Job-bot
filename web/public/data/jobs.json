@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-08T02:10:54+00:00",
+  "generated": "2026-12-08T15:34:52+00:00",
   "first_run": false,
-  "total_fetched": 15430,
+  "total_fetched": 15367,
   "boards_ok": 137,
   "boards": [
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 39,
+    "count": 40,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 44,
+    "count": 43,
     "error": ""
    },
    {
@@ -150,14 +150,14 @@
     "source": "greenhouse",
     "slug": "colemanresearch",
     "company": "VISASQ/COLEMAN",
-    "count": 11,
+    "count": 12,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 191,
+    "count": 190,
     "error": ""
    },
    {
@@ -185,14 +185,14 @@
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 51,
+    "count": 52,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 215,
+    "count": 214,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 8,
+    "count": 10,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 107,
+    "count": 109,
     "error": ""
    },
    {
@@ -269,21 +269,21 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 140,
+    "count": 139,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 66,
+    "count": 65,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 223,
+    "count": 222,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 351,
+    "count": 348,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 203,
+    "count": 202,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 15,
+    "count": 14,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 229,
+    "count": 230,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 44,
+    "count": 48,
     "error": ""
    },
    {
@@ -451,7 +451,7 @@
     "source": "greenhouse",
     "slug": "slice",
     "company": "Slice",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 92,
+    "count": 99,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 154,
+    "count": 152,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 105,
+    "count": 102,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 39,
+    "count": 36,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
@@ -668,21 +668,21 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 60,
+    "count": 61,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "mindtickle",
     "company": "Mindtickle",
-    "count": 17,
+    "count": 16,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 18,
+    "count": 17,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 187,
+    "count": 189,
     "error": ""
    },
    {
@@ -787,28 +787,28 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 410,
+    "count": 411,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5100,
+    "count": 5085,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 110,
+    "count": 111,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1552,
+    "count": 1525,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 528,
+    "count": 523,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 185,
+    "count": 184,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 560,
+    "count": 561,
     "error": ""
    },
    {
@@ -983,7 +983,7 @@
     "source": "smartrecruiters",
     "slug": "ixigo",
     "company": "ixigo",
-    "count": 7,
+    "count": 8,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 630,
+    "count": 623,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 423,
+    "count": 422,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 445,
+    "count": 443,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 357,
+    "count": 356,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 377,
+    "count": 374,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 169,
+    "count": 165,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14130,
-   "location not wanted": 563,
-   "excluded title word (e.g. senior/manager)": 626,
+   "role keywords not matched": 14073,
+   "location not wanted": 562,
+   "excluded title word (e.g. senior/manager)": 623,
    "asks for more experience than max_years_experience": 24,
-   "older than max_age_days": 75
+   "older than max_age_days": 74
   },
   "notes": [],
   "keywords": [
@@ -1661,41 +1661,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000164807079",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Warehouse EWM Key-user",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164807079",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164807079",
-   "location": "bangalore, , India",
-   "remote": false,
-   "posted": "2026-12-02T14:26:49.603000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 64,
-   "reasons": [
-    "title: warehouse",
-    "location: india",
-    "asks ≤1 yrs",
-    "skills: warehouse"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-02T21:39:23+00:00",
-   "llm_score": 65,
-   "llm_reason": "The role aligns with the candidate's warehouse and inventory analytics experience, though it is a functional 'Key-user' role rather than a pure planning/analytics role.",
-   "snippet": "",
-   "track": "supply_chain",
-   "track_label": "Supply Chain & Operations",
-   "resume": "Supply_chain.pdf",
-   "resume_reason": "AI pick: The role aligns with the candidate's warehouse and inventory analytics experience, though it is a functional 'Key-user' role rather than a pure planning/analytics role.",
-   "track_scores": {
-    "supply_chain": 63
-   }
-  },
-  {
    "uid": "greenhouse:worldquant:4730267006",
    "source": "greenhouse",
    "company": "WorldQuant",
@@ -1708,7 +1673,7 @@
    "department": "Technology Division",
    "employment_type": "",
    "seniority": "",
-   "score": 62,
+   "score": 59,
    "reasons": [
     "title: operations analyst",
     "location: mumbai",
@@ -1726,8 +1691,8 @@
    "resume": "icic_1.pdf",
    "resume_reason": "AI pick: The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "track_scores": {
-    "analyst": 58,
-    "supply_chain": 58
+    "analyst": 53,
+    "supply_chain": 53
    }
   },
   {
