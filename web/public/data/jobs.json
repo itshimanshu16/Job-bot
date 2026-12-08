@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-07T08:24:27+00:00",
+  "generated": "2026-12-08T02:10:54+00:00",
   "first_run": false,
-  "total_fetched": 15529,
+  "total_fetched": 15430,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 142,
+    "count": 145,
     "error": ""
    },
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 82,
+    "count": 81,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 38,
+    "count": 39,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 66,
+    "count": 67,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 43,
+    "count": 44,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 259,
+    "count": 253,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 190,
+    "count": 191,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 9,
+    "count": 8,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 108,
+    "count": 107,
     "error": ""
    },
    {
@@ -269,14 +269,14 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 142,
+    "count": 140,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 64,
+    "count": 66,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 358,
+    "count": 351,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 207,
+    "count": 203,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 13,
+    "count": 15,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 231,
+    "count": 229,
     "error": ""
    },
    {
@@ -451,7 +451,7 @@
     "source": "greenhouse",
     "slug": "slice",
     "company": "Slice",
-    "count": 13,
+    "count": 11,
     "error": ""
    },
    {
@@ -472,7 +472,7 @@
     "source": "greenhouse",
     "slug": "squarepointcapital",
     "company": "Squarepoint Capital",
-    "count": 87,
+    "count": 86,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 102,
+    "count": 105,
     "error": ""
    },
    {
@@ -542,14 +542,14 @@
     "source": "greenhouse",
     "slug": "wehrtyou",
     "company": "Hudson River Trading",
-    "count": 86,
+    "count": 84,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 81,
+    "count": 80,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 40,
+    "count": 39,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 10,
+    "count": 9,
     "error": ""
    },
    {
@@ -682,7 +682,7 @@
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 17,
+    "count": 18,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 185,
+    "count": 187,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 415,
+    "count": 410,
     "error": ""
    },
    {
@@ -801,14 +801,14 @@
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 111,
+    "count": 110,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1579,
+    "count": 1552,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 605,
+    "count": 603,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 513,
+    "count": 528,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 278,
+    "count": 185,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 546,
+    "count": 560,
     "error": ""
    },
    {
@@ -983,7 +983,7 @@
     "source": "smartrecruiters",
     "slug": "ixigo",
     "company": "ixigo",
-    "count": 8,
+    "count": 7,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 626,
+    "count": 630,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 420,
+    "count": 423,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 439,
+    "count": 445,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 112,
+    "count": 110,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 356,
+    "count": 357,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 372,
+    "count": 377,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 170,
+    "count": 169,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14232,
-   "location not wanted": 558,
-   "asks for more experience than max_years_experience": 23,
-   "older than max_age_days": 74,
-   "excluded title word (e.g. senior/manager)": 630
+   "role keywords not matched": 14130,
+   "location not wanted": 563,
+   "excluded title word (e.g. senior/manager)": 626,
+   "asks for more experience than max_years_experience": 24,
+   "older than max_age_days": 75
   },
   "notes": [],
   "keywords": [
@@ -1525,41 +1525,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:sutherland:744000165209855",
-   "source": "smartrecruiters",
-   "company": "Sutherland",
-   "title": "Software Engineer Development",
-   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-   "apply_url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-   "location": "Bengaluru, KA, India",
-   "remote": false,
-   "posted": "2026-12-04T10:46:22.590000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 70,
-   "reasons": [
-    "title: software engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-04T13:54:30+00:00",
-   "llm_score": 75,
-   "llm_reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000162221730",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1591,6 +1556,74 @@
    "resume_reason": "AI pick: The candidate's specific experience with demand forecasting models and inventory segmentation aligns perfectly with the core responsibilities of a Demand Planner role.",
    "track_scores": {
     "supply_chain": 55
+   }
+  },
+  {
+   "uid": "greenhouse:deliveroo:8456045",
+   "source": "greenhouse",
+   "company": "Deliveroo ",
+   "title": "Software Engineer- (Market Accelerator)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
+   "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
+   "location": "Hyderabad, India",
+   "remote": null,
+   "posted": "2026-12-07T09:44:27+00:00",
+   "department": "EMEA Engineering",
+   "employment_type": "",
+   "seniority": "",
+   "score": 68,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "posted in last 3 days"
+   ],
+   "flags": [],
+   "min_years": null,
+   "is_new": true,
+   "first_seen": "2026-12-08T02:10:54+00:00",
+   "llm_score": 75,
+   "llm_reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
+   "snippet": "Our Global Structure\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nSoftware Engineer\nJoin us in our mission to transform the way people shop and eat, where impact, innova",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:sutherland:744000165209855",
+   "source": "smartrecruiters",
+   "company": "Sutherland",
+   "title": "Software Engineer Development",
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+   "apply_url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
+   "location": "Bengaluru, KA, India",
+   "remote": false,
+   "posted": "2026-12-04T10:46:22.590000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 68,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-04T13:54:30+00:00",
+   "llm_score": 75,
+   "llm_reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
+   "track_scores": {
+    "software": 60
    }
   },
   {
@@ -1763,40 +1796,6 @@
    "resume_reason": "AI pick: The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
    "track_scores": {
     "software": 55
-   }
-  },
-  {
-   "uid": "greenhouse:rubrik:8349847",
-   "source": "greenhouse",
-   "company": "Rubrik Job Board",
-   "title": "Software Engineer",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
-   "location": "bangalore",
-   "remote": null,
-   "posted": "2026-11-17T00:01:13+00:00",
-   "department": "Engineering",
-   "employment_type": "",
-   "seniority": "",
-   "score": 34,
-   "reasons": [
-    "title: software engineer",
-    "location: bangalore",
-    "skills: redis"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-17T02:57:52+00:00",
-   "llm_score": 15,
-   "llm_reason": "The candidate lacks the required Golang, PKI, and identity protocol expertise, making this a poor fit for a specialized security-focused role.",
-   "snippet": "Location : Pune\nAbout Team & About Role:\nAs a Software Engineer (SE) in the Continuous Product Delivery (CPD) team, you will play a key role in providing long term stability and last mile delight to our customers. You will work closely with the core engineering team, product, and support org.\nYou will be working across Rubrik releases on our on-premise data backup & management offering, with a foc",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate lacks the required Golang, PKI, and identity protocol expertise, making this a poor fit for a specialized security-focused role.",
-   "track_scores": {
-    "software": 53
    }
   },
   {
