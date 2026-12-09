@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-09T01:53:43+00:00",
+  "generated": "2026-12-09T17:58:30+00:00",
   "first_run": false,
-  "total_fetched": 15368,
+  "total_fetched": 15442,
   "boards_ok": 137,
   "boards": [
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 40,
+    "count": 45,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 41,
+    "count": 40,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 256,
+    "count": 252,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 192,
+    "count": 186,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 219,
+    "count": 221,
     "error": ""
    },
    {
@@ -227,7 +227,7 @@
     "source": "greenhouse",
     "slug": "glance",
     "company": "Glance",
-    "count": 21,
+    "count": 23,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 109,
+    "count": 110,
     "error": ""
    },
    {
@@ -269,21 +269,21 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 141,
+    "count": 140,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 64,
+    "count": 68,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 223,
+    "count": 222,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 344,
+    "count": 347,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 14,
+    "count": 17,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 231,
+    "count": 235,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 99,
+    "count": 97,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 151,
+    "count": 148,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 100,
+    "count": 105,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 80,
+    "count": 81,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 34,
+    "count": 36,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 9,
+    "count": 8,
     "error": ""
    },
    {
@@ -668,14 +668,14 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 61,
+    "count": 63,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "mindtickle",
     "company": "Mindtickle",
-    "count": 16,
+    "count": 17,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 37,
+    "count": 38,
     "error": ""
    },
    {
@@ -787,28 +787,28 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 412,
+    "count": 420,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5083,
+    "count": 5095,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 111,
+    "count": 109,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1515,
+    "count": 1511,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 602,
+    "count": 601,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 529,
+    "count": 539,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 181,
+    "count": 180,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 566,
+    "count": 578,
     "error": ""
    },
    {
@@ -983,7 +983,7 @@
     "source": "smartrecruiters",
     "slug": "ixigo",
     "company": "ixigo",
-    "count": 8,
+    "count": 9,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 623,
+    "count": 626,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 424,
+    "count": 426,
     "error": ""
    },
    {
@@ -1108,8 +1108,8 @@
    {
     "source": "smartrecruiters",
     "slug": "servicenow",
-    "company": "servicenow",
-    "count": 0,
+    "company": "ServiceNow",
+    "count": 2,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 447,
+    "count": 453,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 110,
+    "count": 112,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 374,
+    "count": 379,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14079,
-   "location not wanted": 561,
-   "excluded title word (e.g. senior/manager)": 620,
-   "asks for more experience than max_years_experience": 23,
-   "older than max_age_days": 74
+   "role keywords not matched": 14153,
+   "location not wanted": 554,
+   "asks for more experience than max_years_experience": 20,
+   "older than max_age_days": 76,
+   "excluded title word (e.g. senior/manager)": 629
   },
   "notes": [],
   "keywords": [
@@ -1525,40 +1525,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000162221730",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Demand Planner - North",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162221730",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000162221730",
-   "location": "New Delhi, DL, India",
-   "remote": false,
-   "posted": "2026-11-18T05:36:58.978000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 70,
-   "reasons": [
-    "title: demand planner",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-18T07:37:06+00:00",
-   "llm_score": 85,
-   "llm_reason": "The candidate's specific experience with demand forecasting models and inventory segmentation aligns perfectly with the core responsibilities of a Demand Planner role.",
-   "snippet": "",
-   "track": "supply_chain",
-   "track_label": "Supply Chain & Operations",
-   "resume": "Supply_chain.pdf",
-   "resume_reason": "AI pick: The candidate's specific experience with demand forecasting models and inventory segmentation aligns perfectly with the core responsibilities of a Demand Planner role.",
-   "track_scores": {
-    "supply_chain": 55
-   }
-  },
-  {
    "uid": "greenhouse:deliveroo:8456045",
    "source": "greenhouse",
    "company": "Deliveroo ",
@@ -1579,7 +1545,7 @@
    ],
    "flags": [],
    "min_years": null,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-08T02:10:54+00:00",
    "llm_score": 75,
    "llm_reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
@@ -1588,40 +1554,6 @@
    "track_label": "Software / Full-stack",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
-   "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "smartrecruiters:sutherland:744000165209855",
-   "source": "smartrecruiters",
-   "company": "Sutherland",
-   "title": "Software Engineer Development",
-   "url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-   "apply_url": "https://jobs.smartrecruiters.com/Sutherland/744000165209855",
-   "location": "Bengaluru, KA, India",
-   "remote": false,
-   "posted": "2026-12-04T10:46:22.590000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 68,
-   "reasons": [
-    "title: software engineer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-04T13:54:30+00:00",
-   "llm_score": 75,
-   "llm_reason": "Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: Sutherland is a large IT services and BPO firm where the HCLTech resume's focus on AI/LLM integration and web data collection aligns best with their enterprise-scale service offerings.",
    "track_scores": {
     "software": 60
    }
@@ -1658,6 +1590,43 @@
    "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "track_scores": {
     "software": 60
+   }
+  },
+  {
+   "uid": "greenhouse:razorpaysoftwareprivatelimited:4761648005",
+   "source": "greenhouse",
+   "company": "Razorpay Software Private Limited",
+   "title": "Associate Business Analyst",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
+   "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
+   "location": "Bengaluru",
+   "remote": null,
+   "posted": "2026-12-09T05:58:54+00:00",
+   "department": "Product Management",
+   "employment_type": "",
+   "seniority": "",
+   "score": 64,
+   "reasons": [
+    "title: business analyst",
+    "location: bengaluru",
+    "posted in last 3 days",
+    "skills: sql, tableau, stakeholder"
+   ],
+   "flags": [
+    "asks for WhatsApp/Telegram contact"
+   ],
+   "min_years": null,
+   "is_new": true,
+   "first_seen": "2026-12-09T17:58:30+00:00",
+   "llm_score": 90,
+   "llm_reason": "The role is a fintech business analyst position requiring SQL, dashboarding, and stakeholder communication, which aligns perfectly with the candidate's experience in SQL-based performance reviews and fintech-adjacent operations.",
+   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, ",
+   "track": "analyst",
+   "track_label": "Analyst & Consulting",
+   "resume": "icic_1.pdf",
+   "resume_reason": "AI pick: The role is a fintech business analyst position requiring SQL, dashboarding, and stakeholder communication, which aligns perfectly with the candidate's experience in SQL-based performance reviews and fintech-adjacent operations.",
+   "track_scores": {
+    "analyst": 39
    }
   },
   {
