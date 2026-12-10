@@ -1,7 +1,7 @@
 {
  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -55,7 +55,7 @@
  },
  "greenhouse:deliveroo:8456045": {
   "first_seen": "2026-12-08T02:10:54+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -73,7 +73,7 @@
  },
  "greenhouse:guidepoint:8959578002": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The job requires 4+ years of deep fundamental analyst experience in private equity or credit research, making it unsuitable for a fresher.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
@@ -271,7 +271,7 @@
  },
  "greenhouse:rubrik:8413157": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -343,7 +343,7 @@
  },
  "greenhouse:worldquant:4730267006": {
   "first_seen": "2026-12-01T22:44:34+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "resume": "icic_1.pdf",
@@ -451,7 +451,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -571,24 +571,6 @@
     "reason": "The job requires Java and Angular, whereas the candidate's stack is TypeScript, React, Next.js, and Node.js.",
     "resume": "HIMANSHU_FINAL_TECH.pdf",
     "score": 25,
-    "track": "software"
-   }
-  }
- },
- "smartrecruiters:boschgroup:744000154602988": {
-  "first_seen": "2026-10-11T22:03:07+00:00",
-  "last_seen": "2026-10-25T22:36:37+00:00",
-  "llm": {
-   "reason": "The job requires C# and Angular, whereas the candidate's stack is TypeScript, React, Next.js, and Node.js.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 15,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "The job requires C# and Angular, whereas the candidate's stack is TypeScript, React, Next.js, and Node.js.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 15,
     "track": "software"
    }
   }
@@ -973,7 +955,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-09T17:58:30+00:00",
+  "last_seen": "2026-12-10T08:52:31+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",

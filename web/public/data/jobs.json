@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-09T17:58:30+00:00",
+  "generated": "2026-12-10T08:52:31+00:00",
   "first_run": false,
-  "total_fetched": 15442,
+  "total_fetched": 15435,
   "boards_ok": 137,
   "boards": [
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 252,
+    "count": 254,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 186,
+    "count": 185,
     "error": ""
    },
    {
@@ -178,7 +178,7 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 15,
+    "count": 16,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 221,
+    "count": 220,
     "error": ""
    },
    {
@@ -206,7 +206,7 @@
     "source": "greenhouse",
     "slug": "fourkites",
     "company": "FourKites",
-    "count": 9,
+    "count": 10,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 347,
+    "count": 349,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 235,
+    "count": 232,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 48,
+    "count": 47,
     "error": ""
    },
    {
@@ -451,7 +451,7 @@
     "source": "greenhouse",
     "slug": "slice",
     "company": "Slice",
-    "count": 10,
+    "count": 9,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 105,
+    "count": 109,
     "error": ""
    },
    {
@@ -542,7 +542,7 @@
     "source": "greenhouse",
     "slug": "wehrtyou",
     "company": "Hudson River Trading",
-    "count": 84,
+    "count": 83,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 36,
+    "count": 34,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 11,
+    "count": 8,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 38,
+    "count": 36,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 420,
+    "count": 425,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5095,
+    "count": 5077,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1511,
+    "count": 1502,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 539,
+    "count": 541,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 180,
+    "count": 179,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 578,
+    "count": 583,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 626,
+    "count": 624,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 426,
+    "count": 434,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 453,
+    "count": 458,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 112,
+    "count": 114,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 356,
+    "count": 355,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 379,
+    "count": 380,
     "error": ""
    },
    {
@@ -1270,7 +1270,7 @@
     "source": "workable",
     "slug": "exponent-energy",
     "company": "Exponent Energy",
-    "count": 64,
+    "count": 65,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14153,
-   "location not wanted": 554,
-   "asks for more experience than max_years_experience": 20,
-   "older than max_age_days": 76,
-   "excluded title word (e.g. senior/manager)": 629
+   "role keywords not matched": 14145,
+   "location not wanted": 559,
+   "excluded title word (e.g. senior/manager)": 626,
+   "older than max_age_days": 79,
+   "asks for more experience than max_years_experience": 19
   },
   "notes": [],
   "keywords": [
@@ -1571,7 +1571,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 68,
+   "score": 65,
    "reasons": [
     "title: data engineer",
     "location: india",
@@ -1589,44 +1589,7 @@
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "greenhouse:razorpaysoftwareprivatelimited:4761648005",
-   "source": "greenhouse",
-   "company": "Razorpay Software Private Limited",
-   "title": "Associate Business Analyst",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
-   "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
-   "location": "Bengaluru",
-   "remote": null,
-   "posted": "2026-12-09T05:58:54+00:00",
-   "department": "Product Management",
-   "employment_type": "",
-   "seniority": "",
-   "score": 64,
-   "reasons": [
-    "title: business analyst",
-    "location: bengaluru",
-    "posted in last 3 days",
-    "skills: sql, tableau, stakeholder"
-   ],
-   "flags": [
-    "asks for WhatsApp/Telegram contact"
-   ],
-   "min_years": null,
-   "is_new": true,
-   "first_seen": "2026-12-09T17:58:30+00:00",
-   "llm_score": 90,
-   "llm_reason": "The role is a fintech business analyst position requiring SQL, dashboarding, and stakeholder communication, which aligns perfectly with the candidate's experience in SQL-based performance reviews and fintech-adjacent operations.",
-   "snippet": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\nRazorpay powers millions of businesses with a smarter, ",
-   "track": "analyst",
-   "track_label": "Analyst & Consulting",
-   "resume": "icic_1.pdf",
-   "resume_reason": "AI pick: The role is a fintech business analyst position requiring SQL, dashboarding, and stakeholder communication, which aligns perfectly with the candidate's experience in SQL-based performance reviews and fintech-adjacent operations.",
-   "track_scores": {
-    "analyst": 39
+    "software": 55
    }
   },
   {
@@ -1662,74 +1625,6 @@
    "track_scores": {
     "analyst": 53,
     "supply_chain": 53
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000162443139",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "VM Brakes - ASW Algorithm Software Developer [Indian OEM]-",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162443139",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000162443139",
-   "location": "pune, , India",
-   "remote": false,
-   "posted": "2026-11-19T06:19:12.866000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: software developer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-19T13:20:00+00:00",
-   "llm_score": 20,
-   "llm_reason": "The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
-   "track_scores": {
-    "software": 55
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000162442879",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "VM Brakes - ASW Algorithm Software Developer [Indian OEM]-",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162442879",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000162442879",
-   "location": "pune, , India",
-   "remote": false,
-   "posted": "2026-11-19T06:18:04.363000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: software developer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-11-19T13:20:00+00:00",
-   "llm_score": 20,
-   "llm_reason": "The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The role is for an embedded/automotive algorithm developer, which does not align with the candidate's full-stack web development profile.",
-   "track_scores": {
-    "software": 55
    }
   },
   {
