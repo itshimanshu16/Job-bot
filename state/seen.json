@@ -1,7 +1,7 @@
 {
  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -55,7 +55,7 @@
  },
  "greenhouse:deliveroo:8456045": {
   "first_seen": "2026-12-08T02:10:54+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -73,7 +73,7 @@
  },
  "greenhouse:guidepoint:8959578002": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The job requires 4+ years of deep fundamental analyst experience in private equity or credit research, making it unsuitable for a fresher.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
@@ -161,42 +161,6 @@
    }
   }
  },
- "greenhouse:razorpaysoftwareprivatelimited:4736957005": {
-  "first_seen": "2026-10-26T15:14:54+00:00",
-  "last_seen": "2026-10-27T05:12:05+00:00",
-  "llm": {
-   "reason": "The role is a fintech business analyst position requiring heavy analytics and stakeholder communication, which strongly matches the candidate's internship and SQL/Excel background.",
-   "resume": "icic_1.pdf",
-   "score": 90,
-   "track": "analyst"
-  },
-  "llm_tracks": {
-   "analyst": {
-    "reason": "The role is a fintech business analyst position requiring heavy analytics and stakeholder communication, which strongly matches the candidate's internship and SQL/Excel background.",
-    "resume": "icic_1.pdf",
-    "score": 90,
-    "track": "analyst"
-   }
-  }
- },
- "greenhouse:razorpaysoftwareprivatelimited:4744129005": {
-  "first_seen": "2026-10-20T13:36:06+00:00",
-  "last_seen": "2026-10-27T05:12:05+00:00",
-  "llm": {
-   "reason": "The role is in fintech and explicitly requires AI-powered workflow automation, which aligns perfectly with the candidate's SQL/GenAI project experience.",
-   "resume": "GEN_AI___NON_TECH_1.pdf",
-   "score": 90,
-   "track": "analyst"
-  },
-  "llm_tracks": {
-   "analyst": {
-    "reason": "The role is in fintech and explicitly requires AI-powered workflow automation, which aligns perfectly with the candidate's SQL/GenAI project experience.",
-    "resume": "GEN_AI___NON_TECH_1.pdf",
-    "score": 90,
-    "track": "analyst"
-   }
-  }
- },
  "greenhouse:razorpaysoftwareprivatelimited:4757678005": {
   "first_seen": "2026-11-26T13:57:50+00:00",
   "last_seen": "2026-11-29T22:42:16+00:00",
@@ -271,7 +235,7 @@
  },
  "greenhouse:rubrik:8413157": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -343,7 +307,7 @@
  },
  "greenhouse:worldquant:4730267006": {
   "first_seen": "2026-12-01T22:44:34+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "resume": "icic_1.pdf",
@@ -451,7 +415,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -955,7 +919,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-10T08:52:31+00:00",
+  "last_seen": "2026-12-11T05:55:54+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -1021,24 +985,6 @@
     "reason": "ServiceNow is a top-tier product company hiring a Software Engineer, making the pure tech resume focusing on full-stack projects the best fit.",
     "resume": "HIMANSHU_FINAL_TECH.pdf",
     "score": 90,
-    "track": "software"
-   }
-  }
- },
- "smartrecruiters:servicenow:744000157740014": {
-  "first_seen": "2026-10-26T15:14:54+00:00",
-  "last_seen": "2026-10-27T05:12:05+00:00",
-  "llm": {
-   "reason": "ServiceNow is a large-scale product company that values full-stack expertise and high-performance backend systems, making the project-heavy resume the best fit.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 85,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "ServiceNow is a large-scale product company that values full-stack expertise and high-performance backend systems, making the project-heavy resume the best fit.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 85,
     "track": "software"
    }
   }
