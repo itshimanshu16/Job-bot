@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-11T05:55:54+00:00",
+  "generated": "2026-12-12T01:35:05+00:00",
   "first_run": false,
-  "total_fetched": 15387,
+  "total_fetched": 15364,
   "boards_ok": 137,
   "boards": [
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 49,
+    "count": 52,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 40,
+    "count": 39,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 251,
+    "count": 244,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 184,
+    "count": 185,
     "error": ""
    },
    {
@@ -185,14 +185,14 @@
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 51,
+    "count": 50,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 225,
+    "count": 227,
     "error": ""
    },
    {
@@ -227,7 +227,7 @@
     "source": "greenhouse",
     "slug": "glance",
     "company": "Glance",
-    "count": 23,
+    "count": 25,
     "error": ""
    },
    {
@@ -248,7 +248,7 @@
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 109,
+    "count": 110,
     "error": ""
    },
    {
@@ -283,7 +283,7 @@
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 222,
+    "count": 220,
     "error": ""
    },
    {
@@ -346,14 +346,14 @@
     "source": "greenhouse",
     "slug": "observeai",
     "company": "Observe.AI",
-    "count": 9,
+    "count": 8,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 343,
+    "count": 344,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 21,
+    "count": 20,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 234,
+    "count": 230,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 148,
+    "count": 147,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 107,
+    "count": 109,
     "error": ""
    },
    {
@@ -542,14 +542,14 @@
     "source": "greenhouse",
     "slug": "wehrtyou",
     "company": "Hudson River Trading",
-    "count": 83,
+    "count": 84,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 80,
+    "count": 81,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 34,
+    "count": 35,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 7,
+    "count": 6,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 8,
+    "count": 10,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 189,
+    "count": 190,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 37,
+    "count": 33,
     "error": ""
    },
    {
@@ -787,28 +787,28 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 428,
+    "count": 429,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5061,
+    "count": 5064,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 109,
+    "count": 111,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1486,
+    "count": 1467,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 599,
+    "count": 597,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 532,
+    "count": 540,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 179,
+    "count": 184,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 565,
+    "count": 570,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 618,
+    "count": 622,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 432,
+    "count": 413,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 456,
+    "count": 451,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 116,
+    "count": 121,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 363,
+    "count": 360,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 386,
+    "count": 382,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 166,
+    "count": 167,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14101,
-   "location not wanted": 553,
-   "excluded title word (e.g. senior/manager)": 629,
-   "asks for more experience than max_years_experience": 20,
-   "older than max_age_days": 77
+   "role keywords not matched": 14084,
+   "location not wanted": 550,
+   "asks for more experience than max_years_experience": 17,
+   "older than max_age_days": 78,
+   "excluded title word (e.g. senior/manager)": 627
   },
   "notes": [],
   "keywords": [
@@ -1522,6 +1522,40 @@
    "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "track_scores": {
     "software": 59
+   }
+  },
+  {
+   "uid": "smartrecruiters:thenielsencompany:3743990017387156",
+   "source": "smartrecruiters",
+   "company": "The Nielsen Company",
+   "title": "Data Analyst I",
+   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156",
+   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156",
+   "location": "Bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-11T07:31:52.439000+00:00",
+   "department": "Data Science, Business Intelligence & Analytics",
+   "employment_type": "Full-time",
+   "seniority": "Not Applicable",
+   "score": 72,
+   "reasons": [
+    "title: data analyst",
+    "location: india",
+    "posted in last 3 days"
+   ],
+   "flags": [],
+   "min_years": null,
+   "is_new": true,
+   "first_seen": "2026-12-12T01:35:05+00:00",
+   "llm_score": 85,
+   "llm_reason": "Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
+   "snippet": "",
+   "track": "analyst",
+   "track_label": "Analyst & Consulting",
+   "resume": "INTERN_ADDED_NON_TECH.pdf",
+   "resume_reason": "AI pick: Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
+   "track_scores": {
+    "analyst": 60
    }
   },
   {
