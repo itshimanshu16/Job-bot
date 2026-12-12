@@ -1,7 +1,7 @@
 {
  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -55,7 +55,7 @@
  },
  "greenhouse:deliveroo:8456045": {
   "first_seen": "2026-12-08T02:10:54+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -73,7 +73,7 @@
  },
  "greenhouse:guidepoint:8959578002": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The job requires 4+ years of deep fundamental analyst experience in private equity or credit research, making it unsuitable for a fresher.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
@@ -217,7 +217,7 @@
  },
  "greenhouse:rubrik:8413157": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -289,7 +289,7 @@
  },
  "greenhouse:worldquant:4730267006": {
   "first_seen": "2026-12-01T22:44:34+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "resume": "icic_1.pdf",
@@ -397,7 +397,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -446,60 +446,6 @@
     "resume": "Supply_chain.pdf",
     "score": 85,
     "track": "supply_chain"
-   }
-  }
- },
- "smartrecruiters:boschgroup:744000154170834": {
-  "first_seen": "2026-10-11T22:03:07+00:00",
-  "last_seen": "2026-10-28T15:09:54+00:00",
-  "llm": {
-   "reason": "The role requires Java and Angular, whereas the candidate's stack is TypeScript, React, and Node.js.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 20,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "The role requires Java and Angular, whereas the candidate's stack is TypeScript, React, and Node.js.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 20,
-    "track": "software"
-   }
-  }
- },
- "smartrecruiters:boschgroup:744000154173553": {
-  "first_seen": "2026-10-11T22:03:07+00:00",
-  "last_seen": "2026-10-28T15:09:54+00:00",
-  "llm": {
-   "reason": "The job requires Java and Angular, but the candidate's stack is TypeScript, React, Node.js, and Python-adjacent tech.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 20,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "The job requires Java and Angular, but the candidate's stack is TypeScript, React, Node.js, and Python-adjacent tech.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 20,
-    "track": "software"
-   }
-  }
- },
- "smartrecruiters:boschgroup:744000154173617": {
-  "first_seen": "2026-10-11T22:03:07+00:00",
-  "last_seen": "2026-10-28T15:09:54+00:00",
-  "llm": {
-   "reason": "The job requires C# and Angular, whereas the candidate's stack is TypeScript, React, Next.js, and Node.js.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 15,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "The job requires C# and Angular, whereas the candidate's stack is TypeScript, React, Next.js, and Node.js.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 15,
-    "track": "software"
    }
   }
  },
@@ -901,7 +847,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -929,24 +875,6 @@
   "llm_tracks": {
    "software": {
     "reason": "H&M is a large-scale product company where the candidate's full-stack experience and LLM/data-scraping projects align well with modern enterprise software engineering requirements.",
-    "resume": "HIMANSHU_FINAL_TECH.pdf",
-    "score": 85,
-    "track": "software"
-   }
-  }
- },
- "smartrecruiters:servicenow:744000157856929": {
-  "first_seen": "2026-10-28T05:49:48+00:00",
-  "last_seen": "2026-10-28T05:49:48+00:00",
-  "llm": {
-   "reason": "ServiceNow is a large-scale product company that values full-stack expertise and high-performance backend systems, making the project-heavy resume the best fit.",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "score": 85,
-   "track": "software"
-  },
-  "llm_tracks": {
-   "software": {
-    "reason": "ServiceNow is a large-scale product company that values full-stack expertise and high-performance backend systems, making the project-heavy resume the best fit.",
     "resume": "HIMANSHU_FINAL_TECH.pdf",
     "score": 85,
     "track": "software"
@@ -1261,7 +1189,7 @@
  },
  "smartrecruiters:thenielsencompany:3743990017387156": {
   "first_seen": "2026-12-12T01:35:05+00:00",
-  "last_seen": "2026-12-12T01:35:05+00:00",
+  "last_seen": "2026-12-12T19:44:19+00:00",
   "llm": {
    "reason": "Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
