@@ -1,7 +1,7 @@
 {
  "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -55,7 +55,7 @@
  },
  "greenhouse:deliveroo:8456045": {
   "first_seen": "2026-12-08T02:10:54+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -73,7 +73,7 @@
  },
  "greenhouse:guidepoint:8959578002": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The job requires 4+ years of deep fundamental analyst experience in private equity or credit research, making it unsuitable for a fresher.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",
@@ -217,7 +217,7 @@
  },
  "greenhouse:rubrik:8413157": {
   "first_seen": "2026-11-26T13:57:50+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -289,7 +289,7 @@
  },
  "greenhouse:worldquant:4730267006": {
   "first_seen": "2026-12-01T22:44:34+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
    "resume": "icic_1.pdf",
@@ -397,7 +397,7 @@
  },
  "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21": {
   "first_seen": "2026-11-24T14:55:50+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The job requires senior-level industry experience (SDE-III), but the candidate is a fresher graduating in 2027.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -847,7 +847,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -859,6 +859,78 @@
     "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
     "resume": "Tredence_New_Tech_1.pdf",
     "score": 75,
+    "track": "software"
+   }
+  }
+ },
+ "smartrecruiters:boschgroup:744000166828398": {
+  "first_seen": "2026-12-14T03:49:17+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
+  "llm": {
+   "reason": "The candidate has strong backend experience with MongoDB and Node.js, but the role requires Python/FastAPI which is not highlighted in the provided resume options.",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "score": 65,
+   "track": "software"
+  },
+  "llm_tracks": {
+   "software": {
+    "reason": "The candidate has strong backend experience with MongoDB and Node.js, but the role requires Python/FastAPI which is not highlighted in the provided resume options.",
+    "resume": "HIMANSHU_FINAL_TECH.pdf",
+    "score": 65,
+    "track": "software"
+   }
+  }
+ },
+ "smartrecruiters:boschgroup:744000166829988": {
+  "first_seen": "2026-12-14T03:49:17+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
+  "llm": {
+   "reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "score": 85,
+   "track": "software"
+  },
+  "llm_tracks": {
+   "software": {
+    "reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
+    "resume": "HIMANSHU_FINAL_TECH.pdf",
+    "score": 85,
+    "track": "software"
+   }
+  }
+ },
+ "smartrecruiters:boschgroup:744000166829990": {
+  "first_seen": "2026-12-14T03:49:17+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
+  "llm": {
+   "reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "score": 15,
+   "track": "software"
+  },
+  "llm_tracks": {
+   "software": {
+    "reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+    "resume": "HIMANSHU_FINAL_TECH.pdf",
+    "score": 15,
+    "track": "software"
+   }
+  }
+ },
+ "smartrecruiters:boschgroup:744000166830198": {
+  "first_seen": "2026-12-14T03:49:17+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
+  "llm": {
+   "reason": "The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
+   "resume": "HCLTech_Resume.pdf",
+   "score": 20,
+   "track": "software"
+  },
+  "llm_tracks": {
+   "software": {
+    "reason": "The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
+    "resume": "HCLTech_Resume.pdf",
+    "score": 20,
     "track": "software"
    }
   }
@@ -1189,7 +1261,7 @@
  },
  "smartrecruiters:thenielsencompany:3743990017387156": {
   "first_seen": "2026-12-12T01:35:05+00:00",
-  "last_seen": "2026-12-13T08:40:44+00:00",
+  "last_seen": "2026-12-14T03:49:17+00:00",
   "llm": {
    "reason": "Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
    "resume": "INTERN_ADDED_NON_TECH.pdf",

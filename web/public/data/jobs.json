@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-13T08:40:44+00:00",
+  "generated": "2026-12-14T03:49:17+00:00",
   "first_run": false,
-  "total_fetched": 15335,
+  "total_fetched": 15345,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 146,
+    "count": 147,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 52,
+    "count": 53,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 138,
+    "count": 139,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 343,
+    "count": 340,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 199,
+    "count": 198,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 230,
+    "count": 229,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 190,
+    "count": 191,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 424,
+    "count": 423,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5056,
+    "count": 5090,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1455,
+    "count": 1441,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 539,
+    "count": 540,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 568,
+    "count": 567,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 412,
+    "count": 405,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 358,
+    "count": 359,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 382,
+    "count": 380,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14053,
+   "role keywords not matched": 14058,
    "location not wanted": 552,
-   "excluded title word (e.g. senior/manager)": 627,
    "asks for more experience than max_years_experience": 17,
-   "older than max_age_days": 78
+   "older than max_age_days": 78,
+   "excluded title word (e.g. senior/manager)": 628
   },
   "notes": [],
   "keywords": [
@@ -1491,6 +1491,41 @@
  },
  "jobs": [
   {
+   "uid": "smartrecruiters:boschgroup:744000166829988",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "EAD2-JD003 Drive Software Developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829988",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829988",
+   "location": "hosur road bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-13T19:02:25.890000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 75,
+   "reasons": [
+    "title: software developer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T03:49:17+00:00",
+   "llm_score": 85,
+   "llm_reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
+   "track_scores": {
+    "software": 65
+   }
+  },
+  {
    "uid": "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638",
    "source": "ashby",
    "company": "Atlan",
@@ -1556,6 +1591,42 @@
    "resume_reason": "AI pick: Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
    "track_scores": {
     "analyst": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000166828398",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Backend Developer (FastAPI, Python, AWS, MongoDB)",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-13T18:20:50.543000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 66,
+   "reasons": [
+    "title: backend",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs",
+    "skills: mongodb"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T03:49:17+00:00",
+   "llm_score": 65,
+   "llm_reason": "The candidate has strong backend experience with MongoDB and Node.js, but the role requires Python/FastAPI which is not highlighted in the provided resume options.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The candidate has strong backend experience with MongoDB and Node.js, but the role requires Python/FastAPI which is not highlighted in the provided resume options.",
+   "track_scores": {
+    "software": 68
    }
   },
   {
@@ -1658,6 +1729,76 @@
    "track_scores": {
     "analyst": 53,
     "supply_chain": 53
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000166830198",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Embedded software developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-13T19:05:16.928000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 42,
+   "reasons": [
+    "title: software developer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T03:49:17+00:00",
+   "llm_score": 20,
+   "llm_reason": "The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
+   "track_scores": {
+    "software": 65
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000166829990",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Embedded software developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+   "location": "coimbatore, , India",
+   "remote": false,
+   "posted": "2026-12-13T19:06:13.736000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 40,
+   "reasons": [
+    "title: software developer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T03:49:17+00:00",
+   "llm_score": 15,
+   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "track_scores": {
+    "software": 65
    }
   },
   {
