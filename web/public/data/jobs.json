@@ -1,16 +1,16 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-14T03:49:17+00:00",
+  "generated": "2026-12-14T21:00:05+00:00",
   "first_run": false,
-  "total_fetched": 15345,
+  "total_fetched": 15317,
   "boards_ok": 137,
   "boards": [
    {
     "source": "ashby",
     "slug": "atlan",
     "company": "Atlan",
-    "count": 9,
+    "count": 10,
     "error": ""
    },
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 147,
+    "count": 148,
     "error": ""
    },
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 80,
+    "count": 79,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 53,
+    "count": 51,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 68,
+    "count": 67,
     "error": ""
    },
    {
@@ -143,21 +143,21 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 245,
+    "count": 236,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "colemanresearch",
     "company": "VISASQ/COLEMAN",
-    "count": 12,
+    "count": 13,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 186,
+    "count": 183,
     "error": ""
    },
    {
@@ -178,7 +178,7 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 18,
+    "count": 19,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 227,
+    "count": 228,
     "error": ""
    },
    {
@@ -206,7 +206,7 @@
     "source": "greenhouse",
     "slug": "fourkites",
     "company": "FourKites",
-    "count": 12,
+    "count": 11,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 110,
+    "count": 109,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 139,
+    "count": 140,
     "error": ""
    },
    {
@@ -283,7 +283,7 @@
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 220,
+    "count": 218,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 340,
+    "count": 338,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 20,
+    "count": 22,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 229,
+    "count": 227,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 47,
+    "count": 46,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 97,
+    "count": 93,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 147,
+    "count": 145,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 111,
+    "count": 103,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 81,
+    "count": 80,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 35,
+    "count": 32,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 6,
+    "count": 8,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 62,
+    "count": 63,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 423,
+    "count": 420,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5090,
+    "count": 5096,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1441,
+    "count": 1436,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 540,
+    "count": 536,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 184,
+    "count": 185,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 567,
+    "count": 574,
     "error": ""
    },
    {
@@ -983,7 +983,7 @@
     "source": "smartrecruiters",
     "slug": "ixigo",
     "company": "ixigo",
-    "count": 9,
+    "count": 10,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 622,
+    "count": 633,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 405,
+    "count": 403,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 451,
+    "count": 449,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 380,
+    "count": 374,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 167,
+    "count": 168,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14058,
-   "location not wanted": 552,
-   "asks for more experience than max_years_experience": 17,
-   "older than max_age_days": 78,
-   "excluded title word (e.g. senior/manager)": 628
+   "role keywords not matched": 14036,
+   "location not wanted": 549,
+   "excluded title word (e.g. senior/manager)": 619,
+   "older than max_age_days": 79,
+   "asks for more experience than max_years_experience": 20
   },
   "notes": [],
   "keywords": [
@@ -1491,6 +1491,76 @@
  },
  "jobs": [
   {
+   "uid": "smartrecruiters:boschgroup:744000166910799",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Software Engineer_Full_Stack",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166910799",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166910799",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-14T10:00:42.869000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 75,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T21:00:05+00:00",
+   "llm_score": 85,
+   "llm_reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
+   "track_scores": {
+    "software": 65
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000166909859",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Software Engineer_Full_Stack",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166909859",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166909859",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-14T09:55:00.900000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 75,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-14T21:00:05+00:00",
+   "llm_score": 85,
+   "llm_reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
+   "track_scores": {
+    "software": 65
+   }
+  },
+  {
    "uid": "smartrecruiters:boschgroup:744000166829988",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1572,11 +1642,10 @@
    "department": "Data Science, Business Intelligence & Analytics",
    "employment_type": "Full-time",
    "seniority": "Not Applicable",
-   "score": 72,
+   "score": 70,
    "reasons": [
     "title: data analyst",
-    "location: india",
-    "posted in last 3 days"
+    "location: india"
    ],
    "flags": [],
    "min_years": null,
@@ -1590,7 +1659,7 @@
    "resume": "INTERN_ADDED_NON_TECH.pdf",
    "resume_reason": "AI pick: Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
    "track_scores": {
-    "analyst": 60
+    "analyst": 55
    }
   },
   {
@@ -1630,39 +1699,6 @@
    }
   },
   {
-   "uid": "greenhouse:deliveroo:8456045",
-   "source": "greenhouse",
-   "company": "Deliveroo ",
-   "title": "Software Engineer- (Market Accelerator)",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
-   "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
-   "location": "Hyderabad, India",
-   "remote": null,
-   "posted": "2026-12-07T09:44:27+00:00",
-   "department": "EMEA Engineering",
-   "employment_type": "",
-   "seniority": "",
-   "score": 65,
-   "reasons": [
-    "title: software engineer",
-    "location: india"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-12-08T02:10:54+00:00",
-   "llm_score": 75,
-   "llm_reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
-   "snippet": "Our Global Structure\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nSoftware Engineer\nJoin us in our mission to transform the way people shop and eat, where impact, innova",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
-   "track_scores": {
-    "software": 55
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000164960269",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1694,6 +1730,39 @@
    "resume_reason": "AI pick: The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "track_scores": {
     "software": 55
+   }
+  },
+  {
+   "uid": "greenhouse:deliveroo:8456045",
+   "source": "greenhouse",
+   "company": "Deliveroo ",
+   "title": "Software Engineer- (Market Accelerator)",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
+   "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8456045",
+   "location": "Hyderabad, India",
+   "remote": null,
+   "posted": "2026-12-07T09:44:27+00:00",
+   "department": "EMEA Engineering",
+   "employment_type": "",
+   "seniority": "",
+   "score": 62,
+   "reasons": [
+    "title: software engineer",
+    "location: india"
+   ],
+   "flags": [],
+   "min_years": null,
+   "is_new": false,
+   "first_seen": "2026-12-08T02:10:54+00:00",
+   "llm_score": 75,
+   "llm_reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
+   "snippet": "Our Global Structure\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nSoftware Engineer\nJoin us in our mission to transform the way people shop and eat, where impact, innova",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
+   "track_scores": {
+    "software": 50
    }
   },
   {
