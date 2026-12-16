@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-15T19:36:23+00:00",
+  "generated": "2026-12-16T09:12:58+00:00",
   "first_run": false,
-  "total_fetched": 15283,
+  "total_fetched": 15279,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 147,
+    "count": 145,
     "error": ""
    },
    {
@@ -66,14 +66,14 @@
     "source": "ashby",
     "slug": "sentry",
     "company": "Sentry",
-    "count": 39,
+    "count": 38,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "signoz",
     "company": "Signoz",
-    "count": 16,
+    "count": 17,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 53,
+    "count": 52,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 228,
+    "count": 225,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 186,
+    "count": 188,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 227,
+    "count": 228,
     "error": ""
    },
    {
@@ -234,7 +234,7 @@
     "source": "greenhouse",
     "slug": "gravitonresearchcapital",
     "company": "Graviton Research Capital LLP",
-    "count": 22,
+    "count": 21,
     "error": ""
    },
    {
@@ -269,14 +269,14 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 139,
+    "count": 138,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 67,
+    "count": 66,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 340,
+    "count": 344,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 25,
+    "count": 24,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 232,
+    "count": 231,
     "error": ""
    },
    {
@@ -584,7 +584,7 @@
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 8,
+    "count": 9,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 10,
+    "count": 9,
     "error": ""
    },
    {
@@ -668,14 +668,14 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 63,
+    "count": 64,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "mindtickle",
     "company": "Mindtickle",
-    "count": 17,
+    "count": 18,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 192,
+    "count": 193,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 421,
+    "count": 422,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5054,
+    "count": 5066,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1422,
+    "count": 1411,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 537,
+    "count": 538,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 583,
+    "count": 580,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 632,
+    "count": 631,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 415,
+    "count": 418,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 120,
+    "count": 121,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 356,
+    "count": 353,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 375,
+    "count": 372,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 14010,
-   "location not wanted": 544,
+   "role keywords not matched": 14004,
+   "location not wanted": 542,
    "older than max_age_days": 81,
-   "excluded title word (e.g. senior/manager)": 611,
-   "asks for more experience than max_years_experience": 19
+   "excluded title word (e.g. senior/manager)": 613,
+   "asks for more experience than max_years_experience": 20
   },
   "notes": [],
   "keywords": [
@@ -1491,6 +1491,42 @@
  },
  "jobs": [
   {
+   "uid": "smartrecruiters:boschgroup:744000167359359",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "SW_TypeScript_NodeJS_Developer_ECT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-16T04:54:24.955000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 76,
+   "reasons": [
+    "title: nodejs",
+    "location: india",
+    "posted in last 3 days",
+    "asks ≤1 yrs",
+    "skills: typescript"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": true,
+   "first_seen": "2026-12-16T09:12:58+00:00",
+   "llm_score": 85,
+   "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
+   "track_scores": {
+    "software": 68
+   }
+  },
+  {
    "uid": "smartrecruiters:boschgroup:744000167187116",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1547,7 +1583,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-14T21:00:05+00:00",
    "llm_score": 85,
    "llm_reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
@@ -1582,7 +1618,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-14T21:00:05+00:00",
    "llm_score": 85,
    "llm_reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
