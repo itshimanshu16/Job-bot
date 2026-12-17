@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-17T05:59:26+00:00",
+  "generated": "2026-12-17T15:08:44+00:00",
   "first_run": false,
-  "total_fetched": 15222,
+  "total_fetched": 15233,
   "boards_ok": 137,
   "boards": [
    {
@@ -80,7 +80,7 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 81,
+    "count": 78,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 68,
+    "count": 66,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 37,
+    "count": 36,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 187,
+    "count": 192,
     "error": ""
    },
    {
@@ -178,21 +178,21 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 16,
+    "count": 17,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 45,
+    "count": 47,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 230,
+    "count": 229,
     "error": ""
    },
    {
@@ -241,7 +241,7 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
@@ -276,7 +276,7 @@
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 59,
+    "count": 58,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 338,
+    "count": 335,
     "error": ""
    },
    {
@@ -395,7 +395,7 @@
     "source": "greenhouse",
     "slug": "project44",
     "company": "project44",
-    "count": 10,
+    "count": 9,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 21,
+    "count": 25,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 235,
+    "count": 236,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 142,
+    "count": 145,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 36,
+    "count": 35,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 9,
+    "count": 13,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 64,
+    "count": 63,
     "error": ""
    },
    {
@@ -682,7 +682,7 @@
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 18,
+    "count": 19,
     "error": ""
    },
    {
@@ -787,28 +787,28 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 422,
+    "count": 421,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5025,
+    "count": 5002,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 114,
+    "count": 115,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1417,
+    "count": 1430,
     "error": ""
    },
    {
@@ -878,14 +878,14 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 539,
+    "count": 540,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 187,
+    "count": 188,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 580,
+    "count": 574,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 628,
+    "count": 630,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 419,
+    "count": 418,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 454,
+    "count": 459,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 124,
+    "count": 126,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 349,
+    "count": 357,
     "error": ""
    },
    {
@@ -1270,7 +1270,7 @@
     "source": "workable",
     "slug": "exponent-energy",
     "company": "Exponent Energy",
-    "count": 66,
+    "count": 67,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13941,
-   "location not wanted": 547,
-   "older than max_age_days": 81,
-   "asks for more experience than max_years_experience": 22,
-   "excluded title word (e.g. senior/manager)": 612
+   "role keywords not matched": 13958,
+   "location not wanted": 550,
+   "older than max_age_days": 83,
+   "asks for more experience than max_years_experience": 17,
+   "excluded title word (e.g. senior/manager)": 608
   },
   "notes": [],
   "keywords": [
@@ -1513,7 +1513,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-16T09:12:58+00:00",
    "llm_score": 85,
    "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
@@ -1574,11 +1574,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 75,
+   "score": 72,
    "reasons": [
     "title: software engineer",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs"
    ],
    "flags": [],
@@ -1593,7 +1592,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "track_scores": {
-    "software": 65
+    "software": 60
    }
   },
   {
@@ -1609,11 +1608,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 75,
+   "score": 72,
    "reasons": [
     "title: software engineer",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs"
    ],
    "flags": [],
@@ -1628,41 +1626,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "track_scores": {
-    "software": 65
-   }
-  },
-  {
-   "uid": "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-   "source": "ashby",
-   "company": "Atlan",
-   "title": "AI Native Builder - Frontend",
-   "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-   "apply_url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638/application",
-   "location": "India",
-   "remote": true,
-   "posted": "2026-11-26T08:06:11.586000+00:00",
-   "department": "Engineering",
-   "employment_type": "Full time",
-   "seniority": "",
-   "score": 74,
-   "reasons": [
-    "title: frontend",
-    "location: india",
-    "skills: typescript, react, llm"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 90,
-   "llm_reason": "Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
-   "snippet": "WHO WE ARE\n\nAtlan is building the context layer for enterprise AI. Enterprises are pouring money into AI and most of it dies in production because the AI does not understand the business context around the data. That is the problem Atlan solves.\n\nGartner has named context the defining issue in enterprise AI, and calls context graphs the essential infrastructure for AI agents, naming Atlan one of t",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: Strong React and TypeScript frontend skills paired with hands-on AI/LLM project experience make this a great product startup fit.",
-   "track_scores": {
-    "software": 59
+    "software": 60
    }
   },
   {
@@ -2111,44 +2075,6 @@
    "resume_reason": "AI pick: The job requires 7-8 years of experience and a specific .NET/Angular stack, making it unsuitable for a fresher with a MERN/Next.js background.",
    "track_scores": {
     "software": 65
-   }
-  },
-  {
-   "uid": "greenhouse:rubrik:8413157",
-   "source": "greenhouse",
-   "company": "Rubrik Job Board",
-   "title": "Software Engineer (UI) - Winter Intern",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-   "location": "Bangalore",
-   "remote": null,
-   "posted": "2026-11-26T08:53:02+00:00",
-   "department": "Engineering",
-   "employment_type": "",
-   "seniority": "",
-   "score": 25,
-   "reasons": [
-    "title: software engineer",
-    "location: bangalore",
-    "open to 2027 batch",
-    "skills: javascript, typescript, react, html, css"
-   ],
-   "flags": [
-    "asks for CGPA 8+ (resume shows 7.64)",
-    "may require a CS/IT degree"
-   ],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-11-26T13:57:50+00:00",
-   "llm_score": 0,
-   "llm_reason": "The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "snippet": "About Company\nRubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with genera",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate is a Mechanical Engineering student, whereas the role requires Computer Science or related fields.",
-   "track_scores": {
-    "software": 50
    }
   }
  ]
