@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-17T20:36:36+00:00",
+  "generated": "2026-12-18T05:30:36+00:00",
   "first_run": false,
-  "total_fetched": 15221,
+  "total_fetched": 15205,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 146,
+    "count": 151,
     "error": ""
    },
    {
@@ -178,7 +178,7 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 17,
+    "count": 18,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 228,
+    "count": 230,
     "error": ""
    },
    {
@@ -269,21 +269,21 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 136,
+    "count": 135,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 58,
+    "count": 57,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 216,
+    "count": 215,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 339,
+    "count": 338,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 230,
+    "count": 232,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 144,
+    "count": 146,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 107,
+    "count": 108,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 37,
+    "count": 39,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 426,
+    "count": 429,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 5008,
+    "count": 4993,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1420,
+    "count": 1413,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 544,
+    "count": 540,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 575,
+    "count": 576,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 630,
+    "count": 623,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 414,
+    "count": 411,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 126,
+    "count": 129,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 355,
+    "count": 358,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 370,
+    "count": 369,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13949,
-   "location not wanted": 550,
+   "role keywords not matched": 13935,
+   "location not wanted": 547,
    "older than max_age_days": 82,
    "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 606
+   "excluded title word (e.g. senior/manager)": 607
   },
   "notes": [],
   "keywords": [
@@ -1834,181 +1834,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000167086497",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "PLC Automation Engineer-ECF2",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-15T05:15:17.926000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000167087219",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "PLC Automation Engineer-ECF2",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087219",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087219",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-15T05:14:07.133000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000167087169",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "PLC Automation Engineer-ECF2",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087169",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087169",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-15T05:13:04.993000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000167086589",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "PLC Automation Engineer-ECF2",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086589",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086589",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-15T05:05:30.621000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000167086409",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "PLC Automation Engineer-ECF2",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086409",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086409",
-   "location": "bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-15T05:01:23.114000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: automation engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "Tredence_New_Tech_1.pdf",
-   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000166829990",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -2038,6 +1863,176 @@
    "track_label": "Software / Full-stack",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167086497",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "PLC Automation Engineer-ECF2",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086497",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-15T05:15:17.926000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: automation engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167087219",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "PLC Automation Engineer-ECF2",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087219",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087219",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-15T05:14:07.133000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: automation engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167087169",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "PLC Automation Engineer-ECF2",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087169",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167087169",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-15T05:13:04.993000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: automation engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167086589",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "PLC Automation Engineer-ECF2",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086589",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086589",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-15T05:05:30.621000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: automation engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167086409",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "PLC Automation Engineer-ECF2",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086409",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167086409",
+   "location": "bengaluru, , India",
+   "remote": false,
+   "posted": "2026-12-15T05:01:23.114000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: automation engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "Tredence_New_Tech_1.pdf",
+   "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
     "software": 60
    }
