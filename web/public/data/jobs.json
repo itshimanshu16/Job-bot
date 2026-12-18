@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-18T05:30:36+00:00",
+  "generated": "2026-12-18T15:04:22+00:00",
   "first_run": false,
-  "total_fetched": 15205,
+  "total_fetched": 15186,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 151,
+    "count": 152,
     "error": ""
    },
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 74,
+    "count": 57,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 51,
+    "count": 54,
     "error": ""
    },
    {
@@ -150,14 +150,14 @@
     "source": "greenhouse",
     "slug": "colemanresearch",
     "company": "VISASQ/COLEMAN",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 190,
+    "count": 186,
     "error": ""
    },
    {
@@ -185,14 +185,14 @@
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 47,
+    "count": 45,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 230,
+    "count": 229,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 110,
+    "count": 109,
     "error": ""
    },
    {
@@ -283,7 +283,7 @@
     "source": "greenhouse",
     "slug": "janestreet",
     "company": "Jane Street",
-    "count": 215,
+    "count": 214,
     "error": ""
    },
    {
@@ -346,14 +346,14 @@
     "source": "greenhouse",
     "slug": "observeai",
     "company": "Observe.AI",
-    "count": 8,
+    "count": 7,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 338,
+    "count": 336,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 199,
+    "count": 200,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 232,
+    "count": 234,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 46,
+    "count": 47,
     "error": ""
    },
    {
@@ -472,7 +472,7 @@
     "source": "greenhouse",
     "slug": "squarepointcapital",
     "company": "Squarepoint Capital",
-    "count": 85,
+    "count": 84,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 146,
+    "count": 145,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 39,
+    "count": 40,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 13,
+    "count": 14,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 63,
+    "count": 64,
     "error": ""
    },
    {
@@ -682,7 +682,7 @@
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 19,
+    "count": 18,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 186,
+    "count": 188,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4993,
+    "count": 4984,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1413,
+    "count": 1408,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 540,
+    "count": 549,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 576,
+    "count": 574,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 623,
+    "count": 620,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 411,
+    "count": 408,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 460,
+    "count": 462,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 129,
+    "count": 134,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 358,
+    "count": 367,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 369,
+    "count": 367,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 171,
+    "count": 172,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13935,
+   "role keywords not matched": 13920,
    "location not wanted": 547,
-   "older than max_age_days": 82,
+   "older than max_age_days": 83,
    "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 607
+   "excluded title word (e.g. senior/manager)": 602
   },
   "notes": [],
   "keywords": [
@@ -1539,11 +1539,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 75,
+   "score": 72,
    "reasons": [
     "title: software developer",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs"
    ],
    "flags": [],
@@ -1558,7 +1557,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
    "track_scores": {
-    "software": 65
+    "software": 60
    }
   },
   {
@@ -1642,7 +1641,7 @@
    "department": "Data Science, Business Intelligence & Analytics",
    "employment_type": "Full-time",
    "seniority": "Not Applicable",
-   "score": 70,
+   "score": 68,
    "reasons": [
     "title: data analyst",
     "location: india"
@@ -1659,7 +1658,7 @@
    "resume": "INTERN_ADDED_NON_TECH.pdf",
    "resume_reason": "AI pick: Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
    "track_scores": {
-    "analyst": 55
+    "analyst": 50
    }
   },
   {
@@ -1799,41 +1798,6 @@
    }
   },
   {
-   "uid": "smartrecruiters:boschgroup:744000167090678",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
-   "location": "bangalore, , India",
-   "remote": false,
-   "posted": "2026-12-15T06:02:36.611000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: software engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-15T19:36:23+00:00",
-   "llm_score": 10,
-   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HCLTech_Resume.pdf",
-   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000166829990",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1863,6 +1827,40 @@
    "track_label": "Software / Full-stack",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "track_scores": {
+    "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000167090678",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-15T06:02:36.611000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-15T19:36:23+00:00",
+   "llm_score": 10,
+   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HCLTech_Resume.pdf",
+   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
    "track_scores": {
     "software": 60
    }
@@ -2050,11 +2048,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 32,
+   "score": 30,
    "reasons": [
     "title: full stack",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs"
    ],
    "flags": [],
@@ -2069,7 +2066,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The job requires 7-8 years of experience and a specific .NET/Angular stack, making it unsuitable for a fresher with a MERN/Next.js background.",
    "track_scores": {
-    "software": 65
+    "software": 60
    }
   }
  ]
