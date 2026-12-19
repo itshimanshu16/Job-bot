@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-19T05:21:44+00:00",
+  "generated": "2026-12-19T14:15:38+00:00",
   "first_run": false,
-  "total_fetched": 15175,
+  "total_fetched": 15174,
   "boards_ok": 137,
   "boards": [
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 433,
+    "count": 431,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1396,
+    "count": 1399,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 550,
+    "count": 548,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 582,
+    "count": 580,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 423,
+    "count": 424,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 133,
+    "count": 134,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13911,
-   "location not wanted": 547,
-   "excluded title word (e.g. senior/manager)": 599,
+   "role keywords not matched": 13910,
+   "location not wanted": 546,
    "older than max_age_days": 84,
-   "asks for more experience than max_years_experience": 17
+   "asks for more experience than max_years_experience": 17,
+   "excluded title word (e.g. senior/manager)": 600
   },
   "notes": [],
   "keywords": [
