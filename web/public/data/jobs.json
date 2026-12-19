@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-19T14:15:38+00:00",
+  "generated": "2026-12-19T19:51:47+00:00",
   "first_run": false,
-  "total_fetched": 15174,
+  "total_fetched": 15171,
   "boards_ok": 137,
   "boards": [
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 241,
+    "count": 240,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4970,
+    "count": 4969,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1399,
+    "count": 1398,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13910,
+   "role keywords not matched": 13908,
    "location not wanted": 546,
    "older than max_age_days": 84,
    "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 600
+   "excluded title word (e.g. senior/manager)": 599
   },
   "notes": [],
   "keywords": [
