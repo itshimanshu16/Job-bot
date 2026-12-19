@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-19T19:51:47+00:00",
+  "generated": "2026-12-19T23:07:13+00:00",
   "first_run": false,
-  "total_fetched": 15171,
+  "total_fetched": 15166,
   "boards_ok": 137,
   "boards": [
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1398,
+    "count": 1395,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 580,
+    "count": 579,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 424,
+    "count": 423,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13908,
+   "role keywords not matched": 13904,
    "location not wanted": 546,
    "older than max_age_days": 84,
    "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 599
+   "excluded title word (e.g. senior/manager)": 598
   },
   "notes": [],
   "keywords": [
