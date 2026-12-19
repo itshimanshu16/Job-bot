@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-18T20:34:32+00:00",
+  "generated": "2026-12-19T05:21:44+00:00",
   "first_run": false,
-  "total_fetched": 15185,
+  "total_fetched": 15175,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 153,
+    "count": 152,
     "error": ""
    },
    {
@@ -66,7 +66,7 @@
     "source": "ashby",
     "slug": "sentry",
     "company": "Sentry",
-    "count": 38,
+    "count": 36,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 227,
+    "count": 226,
     "error": ""
    },
    {
@@ -276,7 +276,7 @@
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 57,
+    "count": 56,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 145,
+    "count": 144,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 104,
+    "count": 103,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4974,
+    "count": 4970,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1404,
+    "count": 1396,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 598,
+    "count": 602,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 551,
+    "count": 550,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 577,
+    "count": 582,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 621,
+    "count": 616,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 417,
+    "count": 423,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 462,
+    "count": 463,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 134,
+    "count": 133,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13920,
-   "location not wanted": 548,
+   "role keywords not matched": 13911,
+   "location not wanted": 547,
+   "excluded title word (e.g. senior/manager)": 599,
    "older than max_age_days": 84,
-   "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 599
+   "asks for more experience than max_years_experience": 17
   },
   "notes": [],
   "keywords": [
@@ -1503,11 +1503,10 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 76,
+   "score": 74,
    "reasons": [
     "title: nodejs",
     "location: india",
-    "posted in last 3 days",
     "asks ≤1 yrs",
     "skills: typescript"
    ],
@@ -1523,7 +1522,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
    "track_scores": {
-    "software": 68
+    "software": 63
    }
   },
   {
