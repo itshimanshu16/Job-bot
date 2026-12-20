@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-20T14:36:52+00:00",
+  "generated": "2026-12-20T20:08:06+00:00",
   "first_run": false,
-  "total_fetched": 15161,
+  "total_fetched": 15170,
   "boards_ok": 137,
   "boards": [
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 331,
+    "count": 330,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 144,
+    "count": 143,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 430,
+    "count": 429,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4968,
+    "count": 4981,
     "error": ""
    },
    {
@@ -1046,7 +1046,7 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 614,
+    "count": 616,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 134,
+    "count": 133,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 368,
+    "count": 366,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13900,
-   "location not wanted": 546,
+   "role keywords not matched": 13910,
+   "location not wanted": 545,
+   "excluded title word (e.g. senior/manager)": 597,
    "older than max_age_days": 84,
-   "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 597
+   "asks for more experience than max_years_experience": 17
   },
   "notes": [],
   "keywords": [
@@ -1775,7 +1775,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 40,
+   "score": 38,
    "reasons": [
     "title: software developer",
     "location: india",
@@ -1793,41 +1793,7 @@
    "resume": "HCLTech_Resume.pdf",
    "resume_reason": "AI pick: The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
    "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000166829990",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Embedded software developer",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
-   "location": "coimbatore, , India",
-   "remote": false,
-   "posted": "2026-12-13T19:06:13.736000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 38,
-   "reasons": [
-    "title: software developer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-14T03:49:17+00:00",
-   "llm_score": 15,
-   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
-   "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -2032,6 +1998,40 @@
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
     "software": 60
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000166829990",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Embedded software developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+   "location": "coimbatore, , India",
+   "remote": false,
+   "posted": "2026-12-13T19:06:13.736000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 35,
+   "reasons": [
+    "title: software developer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-14T03:49:17+00:00",
+   "llm_score": 15,
+   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
+   "track_scores": {
+    "software": 55
    }
   },
   {
