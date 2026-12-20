@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-19T23:07:13+00:00",
+  "generated": "2026-12-20T05:11:25+00:00",
   "first_run": false,
-  "total_fetched": 15166,
+  "total_fetched": 15159,
   "boards_ok": 137,
   "boards": [
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 25,
+    "count": 24,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 431,
+    "count": 430,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4969,
+    "count": 4968,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1395,
+    "count": 1392,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 548,
+    "count": 549,
     "error": ""
    },
    {
@@ -1046,7 +1046,7 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 616,
+    "count": 614,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13904,
+   "role keywords not matched": 13898,
    "location not wanted": 546,
+   "excluded title word (e.g. senior/manager)": 597,
    "older than max_age_days": 84,
-   "asks for more experience than max_years_experience": 17,
-   "excluded title word (e.g. senior/manager)": 598
+   "asks for more experience than max_years_experience": 17
   },
   "notes": [],
   "keywords": [
