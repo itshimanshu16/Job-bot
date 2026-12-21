@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-21T05:48:57+00:00",
+  "generated": "2026-12-21T17:57:13+00:00",
   "first_run": false,
-  "total_fetched": 15142,
+  "total_fetched": 15102,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 152,
+    "count": 151,
     "error": ""
    },
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 55,
+    "count": 49,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 54,
+    "count": 53,
     "error": ""
    },
    {
@@ -101,7 +101,7 @@
     "source": "greenhouse",
     "slug": "alphasights",
     "company": "AlphaSights",
-    "count": 66,
+    "count": 65,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 37,
+    "count": 38,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 188,
+    "count": 180,
     "error": ""
    },
    {
@@ -178,21 +178,21 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 18,
+    "count": 19,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 33,
+    "count": 31,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 223,
+    "count": 226,
     "error": ""
    },
    {
@@ -234,7 +234,7 @@
     "source": "greenhouse",
     "slug": "gravitonresearchcapital",
     "company": "Graviton Research Capital LLP",
-    "count": 21,
+    "count": 19,
     "error": ""
    },
    {
@@ -248,7 +248,7 @@
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 110,
+    "count": 111,
     "error": ""
    },
    {
@@ -269,14 +269,14 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 135,
+    "count": 141,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 56,
+    "count": 55,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 331,
+    "count": 333,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 200,
+    "count": 199,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 23,
+    "count": 24,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 240,
+    "count": 238,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 103,
+    "count": 104,
     "error": ""
    },
    {
@@ -577,14 +577,14 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 43,
+    "count": 44,
     "error": ""
    },
    {
     "source": "lever",
     "slug": "cred",
     "company": "Cred",
-    "count": 16,
+    "count": 15,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 189,
+    "count": 187,
     "error": ""
    },
    {
@@ -710,7 +710,7 @@
     "source": "lever",
     "slug": "pocketfm",
     "company": "Pocketfm",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
@@ -759,7 +759,7 @@
     "source": "lever",
     "slug": "zeta",
     "company": "Zeta",
-    "count": 32,
+    "count": 30,
     "error": ""
    },
    {
@@ -787,28 +787,28 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 424,
+    "count": 420,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4975,
+    "count": 4956,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "Freshworks",
     "company": "Freshworks",
-    "count": 116,
+    "count": 114,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1375,
+    "count": 1386,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 547,
+    "count": 543,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 582,
+    "count": 575,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 426,
+    "count": 424,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 463,
+    "count": 464,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 134,
+    "count": 129,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 365,
+    "count": 368,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13881,
-   "location not wanted": 542,
-   "excluded title word (e.g. senior/manager)": 600,
+   "role keywords not matched": 13845,
+   "location not wanted": 547,
    "older than max_age_days": 85,
-   "asks for more experience than max_years_experience": 17
+   "asks for more experience than max_years_experience": 15,
+   "excluded title word (e.g. senior/manager)": 594
   },
   "notes": [],
   "keywords": [
@@ -1491,29 +1491,30 @@
  },
  "jobs": [
   {
-   "uid": "smartrecruiters:boschgroup:744000167359359",
+   "uid": "smartrecruiters:boschgroup:744000168217989",
    "source": "smartrecruiters",
    "company": "Bosch Group",
    "title": "SW_TypeScript_NodeJS_Developer_ECT",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167359359",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
    "location": "bangalore, , India",
    "remote": false,
-   "posted": "2026-12-16T04:54:24.955000+00:00",
+   "posted": "2026-12-21T12:08:25.149000+00:00",
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 74,
+   "score": 76,
    "reasons": [
     "title: nodejs",
     "location: india",
+    "posted in last 3 days",
     "asks ≤1 yrs",
     "skills: typescript"
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-16T09:12:58+00:00",
+   "is_new": true,
+   "first_seen": "2026-12-21T17:57:13+00:00",
    "llm_score": 85,
    "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
    "snippet": "",
@@ -1522,7 +1523,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
    "track_scores": {
-    "software": 63
+    "software": 68
    }
   },
   {
@@ -1572,7 +1573,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 72,
+   "score": 70,
    "reasons": [
     "title: software engineer",
     "location: india",
@@ -1590,7 +1591,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1606,7 +1607,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 72,
+   "score": 70,
    "reasons": [
     "title: software engineer",
     "location: india",
@@ -1624,40 +1625,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "smartrecruiters:thenielsencompany:3743990017387156",
-   "source": "smartrecruiters",
-   "company": "The Nielsen Company",
-   "title": "Data Analyst I",
-   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156",
-   "apply_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017387156",
-   "location": "Bengaluru, , India",
-   "remote": false,
-   "posted": "2026-12-11T07:31:52.439000+00:00",
-   "department": "Data Science, Business Intelligence & Analytics",
-   "employment_type": "Full-time",
-   "seniority": "Not Applicable",
-   "score": 68,
-   "reasons": [
-    "title: data analyst",
-    "location: india"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-12-12T01:35:05+00:00",
-   "llm_score": 85,
-   "llm_reason": "Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
-   "snippet": "",
-   "track": "analyst",
-   "track_label": "Analyst & Consulting",
-   "resume": "INTERN_ADDED_NON_TECH.pdf",
-   "resume_reason": "AI pick: Nielsen is a market research and data analytics firm where the candidate's experience in market research, SQL, and large-scale data analysis aligns perfectly.",
-   "track_scores": {
-    "analyst": 50
+    "software": 55
    }
   },
   {
