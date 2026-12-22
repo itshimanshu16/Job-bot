@@ -1,16 +1,16 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-22T11:42:26+00:00",
+  "generated": "2026-12-22T19:24:16+00:00",
   "first_run": false,
-  "total_fetched": 15092,
+  "total_fetched": 15088,
   "boards_ok": 137,
   "boards": [
    {
     "source": "ashby",
     "slug": "atlan",
     "company": "Atlan",
-    "count": 9,
+    "count": 6,
     "error": ""
    },
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 151,
+    "count": 150,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 54,
+    "count": 48,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 39,
+    "count": 41,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 218,
+    "count": 220,
     "error": ""
    },
    {
@@ -248,7 +248,7 @@
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 110,
+    "count": 112,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 141,
+    "count": 142,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 335,
+    "count": 328,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 25,
+    "count": 24,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 239,
+    "count": 237,
     "error": ""
    },
    {
@@ -451,7 +451,7 @@
     "source": "greenhouse",
     "slug": "slice",
     "company": "Slice",
-    "count": 7,
+    "count": 5,
     "error": ""
    },
    {
@@ -486,7 +486,7 @@
     "source": "greenhouse",
     "slug": "tcs",
     "company": "Thornbury Community Services",
-    "count": 96,
+    "count": 95,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 107,
+    "count": 108,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 42,
+    "count": 40,
     "error": ""
    },
    {
@@ -682,7 +682,7 @@
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 17,
+    "count": 18,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 187,
+    "count": 185,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 426,
+    "count": 427,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4953,
+    "count": 4957,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1372,
+    "count": 1375,
     "error": ""
    },
    {
@@ -822,7 +822,7 @@
     "source": "smartrecruiters",
     "slug": "Walmart30",
     "company": "Walmart",
-    "count": 602,
+    "count": 603,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 540,
+    "count": 543,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 429,
+    "count": 430,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 468,
+    "count": 469,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 373,
+    "count": 374,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 174,
+    "count": 173,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13836,
-   "location not wanted": 554,
-   "excluded title word (e.g. senior/manager)": 591,
-   "older than max_age_days": 83,
-   "asks for more experience than max_years_experience": 13
+   "role keywords not matched": 13835,
+   "location not wanted": 551,
+   "older than max_age_days": 84,
+   "asks for more experience than max_years_experience": 14,
+   "excluded title word (e.g. senior/manager)": 590
   },
   "notes": [],
   "keywords": [
@@ -1513,7 +1513,7 @@
    ],
    "flags": [],
    "min_years": 1,
-   "is_new": true,
+   "is_new": false,
    "first_seen": "2026-12-21T17:57:13+00:00",
    "llm_score": 85,
    "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
@@ -1693,41 +1693,6 @@
    "resume_reason": "AI pick: The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "track_scores": {
     "software": 50
-   }
-  },
-  {
-   "uid": "greenhouse:worldquant:4730267006",
-   "source": "greenhouse",
-   "company": "WorldQuant",
-   "title": "Reference Data Operations Analyst",
-   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4730267006",
-   "apply_url": "https://job-boards.greenhouse.io/worldquant/jobs/4730267006",
-   "location": "Mumbai",
-   "remote": null,
-   "posted": "2026-12-01T14:50:48+00:00",
-   "department": "Technology Division",
-   "employment_type": "",
-   "seniority": "",
-   "score": 59,
-   "reasons": [
-    "title: operations analyst",
-    "location: mumbai",
-    "skills: sql"
-   ],
-   "flags": [],
-   "min_years": null,
-   "is_new": false,
-   "first_seen": "2026-12-01T22:44:34+00:00",
-   "llm_score": 65,
-   "llm_reason": "The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
-   "snippet": "WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a",
-   "track": "analyst",
-   "track_label": "Analyst & Consulting",
-   "resume": "icic_1.pdf",
-   "resume_reason": "AI pick: The candidate has strong SQL and data-validation skills, but lacks the specific domain experience in Security Master and Corporate Actions required for this specialized role.",
-   "track_scores": {
-    "analyst": 53,
-    "supply_chain": 53
    }
   },
   {
