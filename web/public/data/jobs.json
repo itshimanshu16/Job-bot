@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-22T02:11:27+00:00",
+  "generated": "2026-12-22T11:42:26+00:00",
   "first_run": false,
-  "total_fetched": 15114,
+  "total_fetched": 15092,
   "boards_ok": 137,
   "boards": [
    {
@@ -80,14 +80,14 @@
     "source": "ashby",
     "slug": "tekion",
     "company": "Tekion",
-    "count": 48,
+    "count": 45,
     "error": ""
    },
    {
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 53,
+    "count": 54,
     "error": ""
    },
    {
@@ -115,7 +115,7 @@
     "source": "greenhouse",
     "slug": "arcesiumllc",
     "company": "Arcesium LLC",
-    "count": 38,
+    "count": 39,
     "error": ""
    },
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 219,
+    "count": 218,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 181,
+    "count": 180,
     "error": ""
    },
    {
@@ -178,14 +178,14 @@
     "source": "greenhouse",
     "slug": "druva",
     "company": "Druva",
-    "count": 19,
+    "count": 18,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "dunnhumby",
     "company": "dunnhumby",
-    "count": 30,
+    "count": 32,
     "error": ""
    },
    {
@@ -227,7 +227,7 @@
     "source": "greenhouse",
     "slug": "glance",
     "company": "Glance",
-    "count": 25,
+    "count": 24,
     "error": ""
    },
    {
@@ -241,14 +241,14 @@
     "source": "greenhouse",
     "slug": "groww",
     "company": "Groww",
-    "count": 10,
+    "count": 8,
     "error": ""
    },
    {
     "source": "greenhouse",
     "slug": "guidepoint",
     "company": "Guidepoint",
-    "count": 111,
+    "count": 110,
     "error": ""
    },
    {
@@ -276,7 +276,7 @@
     "source": "greenhouse",
     "slug": "inmobi",
     "company": "InMobi ",
-    "count": 55,
+    "count": 53,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 338,
+    "count": 335,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 24,
+    "count": 25,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 238,
+    "count": 239,
     "error": ""
    },
    {
@@ -437,7 +437,7 @@
     "source": "greenhouse",
     "slug": "sigmoid",
     "company": "Sigmoid",
-    "count": 47,
+    "count": 49,
     "error": ""
    },
    {
@@ -451,7 +451,7 @@
     "source": "greenhouse",
     "slug": "slice",
     "company": "Slice",
-    "count": 8,
+    "count": 7,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 142,
+    "count": 141,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 108,
+    "count": 107,
     "error": ""
    },
    {
@@ -549,7 +549,7 @@
     "source": "greenhouse",
     "slug": "worldquant",
     "company": "WorldQuant",
-    "count": 79,
+    "count": 80,
     "error": ""
    },
    {
@@ -612,7 +612,7 @@
     "source": "lever",
     "slug": "fampay",
     "company": "Fampay",
-    "count": 9,
+    "count": 8,
     "error": ""
    },
    {
@@ -668,7 +668,7 @@
     "source": "lever",
     "slug": "meesho",
     "company": "Meesho",
-    "count": 63,
+    "count": 62,
     "error": ""
    },
    {
@@ -682,7 +682,7 @@
     "source": "lever",
     "slug": "netomi",
     "company": "Netomi",
-    "count": 18,
+    "count": 17,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 188,
+    "count": 187,
     "error": ""
    },
    {
@@ -710,7 +710,7 @@
     "source": "lever",
     "slug": "pocketfm",
     "company": "Pocketfm",
-    "count": 11,
+    "count": 10,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 423,
+    "count": 426,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4959,
+    "count": 4953,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1370,
+    "count": 1372,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 543,
+    "count": 540,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 578,
+    "count": 574,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 619,
+    "count": 618,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 432,
+    "count": 429,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 464,
+    "count": 468,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 131,
+    "count": 129,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 369,
+    "count": 364,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 370,
+    "count": 373,
     "error": ""
    },
    {
@@ -1270,7 +1270,7 @@
     "source": "workable",
     "slug": "exponent-energy",
     "company": "Exponent Energy",
-    "count": 67,
+    "count": 69,
     "error": ""
    },
    {
@@ -1312,7 +1312,7 @@
     "source": "workable",
     "slug": "tiger-analytics",
     "company": "Tiger Analytics Inc.",
-    "count": 172,
+    "count": 174,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13855,
-   "location not wanted": 547,
-   "older than max_age_days": 85,
-   "asks for more experience than max_years_experience": 15,
-   "excluded title word (e.g. senior/manager)": 596
+   "role keywords not matched": 13836,
+   "location not wanted": 554,
+   "excluded title word (e.g. senior/manager)": 591,
+   "older than max_age_days": 83,
+   "asks for more experience than max_years_experience": 13
   },
   "notes": [],
   "keywords": [
@@ -1539,7 +1539,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 72,
+   "score": 70,
    "reasons": [
     "title: software developer",
     "location: india",
@@ -1557,7 +1557,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1777,7 +1777,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: software engineer",
     "location: india",
@@ -1795,7 +1795,7 @@
    "resume": "HCLTech_Resume.pdf",
    "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1811,7 +1811,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: automation engineer",
     "location: india",
@@ -1829,7 +1829,7 @@
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1845,7 +1845,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: automation engineer",
     "location: india",
@@ -1863,7 +1863,7 @@
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1879,7 +1879,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: automation engineer",
     "location: india",
@@ -1897,7 +1897,7 @@
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1913,7 +1913,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: automation engineer",
     "location: india",
@@ -1931,7 +1931,7 @@
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   },
   {
@@ -1947,7 +1947,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 35,
+   "score": 32,
    "reasons": [
     "title: automation engineer",
     "location: india",
@@ -1964,40 +1964,6 @@
    "track_label": "Software / Full-stack",
    "resume": "Tredence_New_Tech_1.pdf",
    "resume_reason": "AI pick: The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
-   "track_scores": {
-    "software": 60
-   }
-  },
-  {
-   "uid": "smartrecruiters:boschgroup:744000166829990",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Embedded software developer",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
-   "location": "coimbatore, , India",
-   "remote": false,
-   "posted": "2026-12-13T19:06:13.736000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 35,
-   "reasons": [
-    "title: software developer",
-    "location: india",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-14T03:49:17+00:00",
-   "llm_score": 15,
-   "llm_reason": "The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The candidate is a web/full-stack developer, while the role requires embedded systems expertise (C/C++, RTOS, hardware interaction) which is outside their current tech stack.",
    "track_scores": {
     "software": 55
    }
@@ -2015,7 +1981,7 @@
    "department": "",
    "employment_type": "Full-time",
    "seniority": "Associate",
-   "score": 30,
+   "score": 28,
    "reasons": [
     "title: full stack",
     "location: india",
@@ -2033,7 +1999,7 @@
    "resume": "HIMANSHU_FINAL_TECH.pdf",
    "resume_reason": "AI pick: The job requires 7-8 years of experience and a specific .NET/Angular stack, making it unsuitable for a fresher with a MERN/Next.js background.",
    "track_scores": {
-    "software": 60
+    "software": 55
    }
   }
  ]
