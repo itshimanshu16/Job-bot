@@ -37,7 +37,7 @@
  },
  "greenhouse:deliveroo:8456045": {
   "first_seen": "2026-12-08T02:10:54+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The role requires backend expertise and data-driven experimentation, which aligns well with the candidate's full-stack projects and SQL/analytics internship experience.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -613,7 +613,7 @@
  },
  "smartrecruiters:boschgroup:744000164960269": {
   "first_seen": "2026-12-04T01:10:35+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The role aligns with the candidate's experience in data-heavy projects and SQL, though it is a specialized niche within the Bosch ecosystem.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -685,7 +685,7 @@
  },
  "smartrecruiters:boschgroup:744000166830198": {
   "first_seen": "2026-12-14T03:49:17+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The candidate's profile is heavily focused on web development and data, which lacks the C/C++ and hardware-level expertise required for an embedded software role.",
    "resume": "HCLTech_Resume.pdf",
@@ -703,7 +703,7 @@
  },
  "smartrecruiters:boschgroup:744000166909859": {
   "first_seen": "2026-12-14T21:00:05+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -721,7 +721,7 @@
  },
  "smartrecruiters:boschgroup:744000166910799": {
   "first_seen": "2026-12-14T21:00:05+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The role is a standard Full-Stack SDE position at a large product-based engineering firm, which aligns best with the technical depth and stack showcased in the HIMANSHU_FINAL_TECH resume.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -739,7 +739,7 @@
  },
  "smartrecruiters:boschgroup:744000167086409": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -757,7 +757,7 @@
  },
  "smartrecruiters:boschgroup:744000167086497": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -775,7 +775,7 @@
  },
  "smartrecruiters:boschgroup:744000167086589": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -793,7 +793,7 @@
  },
  "smartrecruiters:boschgroup:744000167087169": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -811,7 +811,7 @@
  },
  "smartrecruiters:boschgroup:744000167087219": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job is for a Mechanical/Automation engineering role, which does not align with the candidate's software development profile.",
    "resume": "Tredence_New_Tech_1.pdf",
@@ -829,7 +829,7 @@
  },
  "smartrecruiters:boschgroup:744000167090678": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The candidate is a web/full-stack developer, while the role requires embedded systems, hardware validation, and automotive ECU expertise.",
    "resume": "HCLTech_Resume.pdf",
@@ -847,7 +847,7 @@
  },
  "smartrecruiters:boschgroup:744000167124319": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The job requires 7-8 years of experience and a specific .NET/Angular stack, making it unsuitable for a fresher with a MERN/Next.js background.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -865,7 +865,7 @@
  },
  "smartrecruiters:boschgroup:744000167187116": {
   "first_seen": "2026-12-15T19:36:23+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and Redis/BullMQ experience align well with industrial software development requirements.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
@@ -901,7 +901,7 @@
  },
  "smartrecruiters:boschgroup:744000168217989": {
   "first_seen": "2026-12-21T17:57:13+00:00",
-  "last_seen": "2026-12-22T19:24:16+00:00",
+  "last_seen": "2026-12-23T00:31:54+00:00",
   "llm": {
    "reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
    "resume": "HIMANSHU_FINAL_TECH.pdf",
