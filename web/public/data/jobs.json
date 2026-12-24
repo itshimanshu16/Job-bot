@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-24T11:36:41+00:00",
+  "generated": "2026-12-24T18:50:32+00:00",
   "first_run": false,
-  "total_fetched": 14591,
+  "total_fetched": 14566,
   "boards_ok": 137,
   "boards": [
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 215,
+    "count": 214,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 230,
+    "count": 231,
     "error": ""
    },
    {
@@ -234,7 +234,7 @@
     "source": "greenhouse",
     "slug": "gravitonresearchcapital",
     "company": "Graviton Research Capital LLP",
-    "count": 19,
+    "count": 18,
     "error": ""
    },
    {
@@ -269,7 +269,7 @@
     "source": "greenhouse",
     "slug": "imc",
     "company": "IMC",
-    "count": 140,
+    "count": 141,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 323,
+    "count": 318,
     "error": ""
    },
    {
@@ -381,7 +381,7 @@
     "source": "greenhouse",
     "slug": "point72",
     "company": "Point72 ",
-    "count": 197,
+    "count": 202,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 21,
+    "count": 20,
     "error": ""
    },
    {
@@ -423,7 +423,7 @@
     "source": "greenhouse",
     "slug": "rubrik",
     "company": "Rubrik Job Board",
-    "count": 236,
+    "count": 234,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 141,
+    "count": 139,
     "error": ""
    },
    {
@@ -514,7 +514,7 @@
     "source": "greenhouse",
     "slug": "twilio",
     "company": "Twilio",
-    "count": 110,
+    "count": 111,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4447,
+    "count": 4427,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1397,
+    "count": 1398,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 543,
+    "count": 542,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 557,
+    "count": 556,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 618,
+    "count": 619,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 425,
+    "count": 422,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 479,
+    "count": 480,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 136,
+    "count": 137,
     "error": ""
    },
    {
@@ -1186,7 +1186,7 @@
     "source": "smartrecruiters",
     "slug": "westerndigital",
     "company": "Western Digital",
-    "count": 354,
+    "count": 355,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 380,
+    "count": 379,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13363,
-   "location not wanted": 532,
-   "excluded title word (e.g. senior/manager)": 587,
+   "role keywords not matched": 13339,
+   "location not wanted": 533,
    "older than max_age_days": 86,
-   "asks for more experience than max_years_experience": 12
+   "asks for more experience than max_years_experience": 12,
+   "excluded title word (e.g. senior/manager)": 585
   },
   "notes": [],
   "keywords": [
@@ -1491,42 +1491,6 @@
  },
  "jobs": [
   {
-   "uid": "smartrecruiters:boschgroup:744000168217989",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "SW_TypeScript_NodeJS_Developer_ECT",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
-   "location": "bangalore, , India",
-   "remote": false,
-   "posted": "2026-12-21T12:08:25.149000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 76,
-   "reasons": [
-    "title: nodejs",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs",
-    "skills: typescript"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-21T17:57:13+00:00",
-   "llm_score": 85,
-   "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
-   "track_scores": {
-    "software": 68
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000168678530",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1559,6 +1523,41 @@
    "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and technical project depth align well with standard SDE requirements.",
    "track_scores": {
     "software": 65
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000168217989",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "SW_TypeScript_NodeJS_Developer_ECT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168217989",
+   "location": "bangalore, , India",
+   "remote": false,
+   "posted": "2026-12-21T12:08:25.149000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 74,
+   "reasons": [
+    "title: nodejs",
+    "location: india",
+    "asks ≤1 yrs",
+    "skills: typescript"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-21T17:57:13+00:00",
+   "llm_score": 85,
+   "llm_reason": "The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
+   "track_scores": {
+    "software": 63
    }
   },
   {
