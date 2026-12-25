@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-25T00:18:59+00:00",
+  "generated": "2026-12-25T11:36:14+00:00",
   "first_run": false,
-  "total_fetched": 14557,
+  "total_fetched": 14205,
   "boards_ok": 137,
   "boards": [
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 317,
+    "count": 314,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 428,
+    "count": 426,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4426,
+    "count": 4076,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1395,
+    "count": 1402,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 541,
+    "count": 540,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 555,
+    "count": 552,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 619,
+    "count": 617,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 422,
+    "count": 424,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 13330,
-   "location not wanted": 533,
-   "older than max_age_days": 86,
-   "asks for more experience than max_years_experience": 12,
-   "excluded title word (e.g. senior/manager)": 585
+   "role keywords not matched": 12996,
+   "location not wanted": 520,
+   "older than max_age_days": 87,
+   "asks for more experience than max_years_experience": 11,
+   "excluded title word (e.g. senior/manager)": 580
   },
   "notes": [],
   "keywords": [
