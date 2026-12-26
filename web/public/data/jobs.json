@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-25T18:45:40+00:00",
+  "generated": "2026-12-26T00:08:30+00:00",
   "first_run": false,
-  "total_fetched": 14205,
+  "total_fetched": 14200,
   "boards_ok": 137,
   "boards": [
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1402,
+    "count": 1397,
     "error": ""
    },
    {
@@ -1345,7 +1345,7 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12996,
+   "role keywords not matched": 12991,
    "location not wanted": 520,
    "older than max_age_days": 87,
    "asks for more experience than max_years_experience": 11,
