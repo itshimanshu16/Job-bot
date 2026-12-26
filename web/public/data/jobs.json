@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-26T00:08:30+00:00",
+  "generated": "2026-12-26T06:03:07+00:00",
   "first_run": false,
-  "total_fetched": 14200,
+  "total_fetched": 14128,
   "boards_ok": 137,
   "boards": [
    {
@@ -73,7 +73,7 @@
     "source": "ashby",
     "slug": "signoz",
     "company": "Signoz",
-    "count": 17,
+    "count": 10,
     "error": ""
    },
    {
@@ -192,7 +192,7 @@
     "source": "greenhouse",
     "slug": "flexport",
     "company": "Flexport",
-    "count": 231,
+    "count": 232,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4077,
+    "count": 4014,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1397,
+    "count": 1394,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12991,
-   "location not wanted": 520,
+   "role keywords not matched": 12927,
+   "location not wanted": 516,
    "older than max_age_days": 87,
    "asks for more experience than max_years_experience": 11,
-   "excluded title word (e.g. senior/manager)": 580
+   "excluded title word (e.g. senior/manager)": 576
   },
   "notes": [],
   "keywords": [
@@ -1491,41 +1491,6 @@
  },
  "jobs": [
   {
-   "uid": "smartrecruiters:boschgroup:744000168678530",
-   "source": "smartrecruiters",
-   "company": "Bosch Group",
-   "title": "Software Engineer_Full_Stack",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
-   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
-   "location": "coimbatore, , India",
-   "remote": false,
-   "posted": "2026-12-23T05:01:59.148000+00:00",
-   "department": "",
-   "employment_type": "Full-time",
-   "seniority": "Associate",
-   "score": 75,
-   "reasons": [
-    "title: software engineer",
-    "location: india",
-    "posted in last 3 days",
-    "asks ≤1 yrs"
-   ],
-   "flags": [],
-   "min_years": 1,
-   "is_new": false,
-   "first_seen": "2026-12-23T11:33:44+00:00",
-   "llm_score": 85,
-   "llm_reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and technical project depth align well with standard SDE requirements.",
-   "snippet": "",
-   "track": "software",
-   "track_label": "Software / Full-stack",
-   "resume": "HIMANSHU_FINAL_TECH.pdf",
-   "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and technical project depth align well with standard SDE requirements.",
-   "track_scores": {
-    "software": 65
-   }
-  },
-  {
    "uid": "smartrecruiters:boschgroup:744000168217989",
    "source": "smartrecruiters",
    "company": "Bosch Group",
@@ -1558,6 +1523,40 @@
    "resume_reason": "AI pick: The role aligns perfectly with the candidate's core stack (TypeScript/Node.js), and the HIMANSHU_FINAL_TECH resume best highlights the technical depth required for a product-focused developer role.",
    "track_scores": {
     "software": 63
+   }
+  },
+  {
+   "uid": "smartrecruiters:boschgroup:744000168678530",
+   "source": "smartrecruiters",
+   "company": "Bosch Group",
+   "title": "Software Engineer_Full_Stack",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
+   "location": "coimbatore, , India",
+   "remote": false,
+   "posted": "2026-12-23T05:01:59.148000+00:00",
+   "department": "",
+   "employment_type": "Full-time",
+   "seniority": "Associate",
+   "score": 72,
+   "reasons": [
+    "title: software engineer",
+    "location: india",
+    "asks ≤1 yrs"
+   ],
+   "flags": [],
+   "min_years": 1,
+   "is_new": false,
+   "first_seen": "2026-12-23T11:33:44+00:00",
+   "llm_score": 85,
+   "llm_reason": "Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and technical project depth align well with standard SDE requirements.",
+   "snippet": "",
+   "track": "software",
+   "track_label": "Software / Full-stack",
+   "resume": "HIMANSHU_FINAL_TECH.pdf",
+   "resume_reason": "AI pick: Bosch is a large-scale product/engineering firm where the candidate's full-stack expertise and technical project depth align well with standard SDE requirements.",
+   "track_scores": {
+    "software": 60
    }
   },
   {
