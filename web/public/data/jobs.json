@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-26T06:03:07+00:00",
+  "generated": "2026-12-26T14:56:03+00:00",
   "first_run": false,
-  "total_fetched": 14128,
+  "total_fetched": 14121,
   "boards_ok": 137,
   "boards": [
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 425,
+    "count": 426,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4014,
+    "count": 4002,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1394,
+    "count": 1397,
     "error": ""
    },
    {
@@ -1158,7 +1158,7 @@
     "source": "smartrecruiters",
     "slug": "thenielsencompany",
     "company": "The Nielsen Company",
-    "count": 137,
+    "count": 138,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12927,
-   "location not wanted": 516,
+   "role keywords not matched": 12919,
+   "location not wanted": 517,
+   "excluded title word (e.g. senior/manager)": 576,
    "older than max_age_days": 87,
-   "asks for more experience than max_years_experience": 11,
-   "excluded title word (e.g. senior/manager)": 576
+   "asks for more experience than max_years_experience": 11
   },
   "notes": [],
   "keywords": [
