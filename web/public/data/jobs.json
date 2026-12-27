@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-26T23:43:01+00:00",
+  "generated": "2026-12-27T05:53:26+00:00",
   "first_run": false,
-  "total_fetched": 14117,
+  "total_fetched": 14111,
   "boards_ok": 137,
   "boards": [
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4001,
+    "count": 4000,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1395,
+    "count": 1394,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 540,
+    "count": 539,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 552,
+    "count": 551,
     "error": ""
    },
    {
@@ -1046,7 +1046,7 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 618,
+    "count": 616,
     "error": ""
    },
    {
@@ -1345,7 +1345,7 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12915,
+   "role keywords not matched": 12909,
    "location not wanted": 517,
    "older than max_age_days": 87,
    "asks for more experience than max_years_experience": 11,
