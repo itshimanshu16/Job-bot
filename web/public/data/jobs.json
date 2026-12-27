@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-27T05:53:26+00:00",
+  "generated": "2026-12-27T15:24:23+00:00",
   "first_run": false,
-  "total_fetched": 14111,
+  "total_fetched": 14120,
   "boards_ok": 137,
   "boards": [
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 182,
+    "count": 183,
     "error": ""
    },
    {
@@ -409,7 +409,7 @@
     "source": "greenhouse",
     "slug": "razorpaysoftwareprivatelimited",
     "company": "Razorpay Software Private Limited",
-    "count": 20,
+    "count": 19,
     "error": ""
    },
    {
@@ -500,7 +500,7 @@
     "source": "greenhouse",
     "slug": "thirdbridge",
     "company": "Third Bridge",
-    "count": 139,
+    "count": 138,
     "error": ""
    },
    {
@@ -696,7 +696,7 @@
     "source": "lever",
     "slug": "paytm",
     "company": "Paytm",
-    "count": 188,
+    "count": 187,
     "error": ""
    },
    {
@@ -794,7 +794,7 @@
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 4000,
+    "count": 4010,
     "error": ""
    },
    {
@@ -1046,14 +1046,14 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 616,
+    "count": 615,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 423,
+    "count": 425,
     "error": ""
    },
    {
@@ -1345,7 +1345,7 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12909,
+   "role keywords not matched": 12918,
    "location not wanted": 517,
    "older than max_age_days": 87,
    "asks for more experience than max_years_experience": 11,
