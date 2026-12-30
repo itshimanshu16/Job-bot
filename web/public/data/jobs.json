@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2026-12-30T16:13:31+00:00",
+  "generated": "2026-12-30T22:12:34+00:00",
   "first_run": false,
-  "total_fetched": 13960,
+  "total_fetched": 13953,
   "boards_ok": 137,
   "boards": [
    {
@@ -45,7 +45,7 @@
     "source": "ashby",
     "slug": "perplexity",
     "company": "Perplexity",
-    "count": 153,
+    "count": 152,
     "error": ""
    },
    {
@@ -73,7 +73,7 @@
     "source": "ashby",
     "slug": "signoz",
     "company": "Signoz",
-    "count": 10,
+    "count": 11,
     "error": ""
    },
    {
@@ -87,7 +87,7 @@
     "source": "ashby",
     "slug": "thoughtworks",
     "company": "Thoughtworks",
-    "count": 47,
+    "count": 46,
     "error": ""
    },
    {
@@ -157,7 +157,7 @@
     "source": "greenhouse",
     "slug": "deliveroo",
     "company": "Deliveroo ",
-    "count": 179,
+    "count": 180,
     "error": ""
    },
    {
@@ -353,7 +353,7 @@
     "source": "greenhouse",
     "slug": "okta",
     "company": "Okta",
-    "count": 307,
+    "count": 308,
     "error": ""
    },
    {
@@ -577,7 +577,7 @@
     "source": "lever",
     "slug": "coupa",
     "company": "Coupa",
-    "count": 39,
+    "count": 38,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 427,
+    "count": 424,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 3881,
+    "count": 3879,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1409,
+    "count": 1407,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 540,
+    "count": 538,
     "error": ""
    },
    {
@@ -1053,7 +1053,7 @@
     "source": "smartrecruiters",
     "slug": "nielseniq",
     "company": "NielsenIQ",
-    "count": 425,
+    "count": 427,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12762,
-   "location not wanted": 519,
+   "role keywords not matched": 12758,
+   "location not wanted": 518,
    "older than max_age_days": 87,
    "asks for more experience than max_years_experience": 11,
-   "excluded title word (e.g. senior/manager)": 571
+   "excluded title word (e.g. senior/manager)": 569
   },
   "notes": [],
   "keywords": [
