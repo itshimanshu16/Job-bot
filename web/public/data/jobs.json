@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2027-01-01T01:25:52+00:00",
+  "generated": "2027-01-01T12:53:43+00:00",
   "first_run": false,
-  "total_fetched": 13926,
+  "total_fetched": 13918,
   "boards_ok": 137,
   "boards": [
    {
@@ -367,7 +367,7 @@
     "source": "greenhouse",
     "slug": "optiverprivate",
     "company": "Optiver Private Jobs",
-    "count": 7,
+    "count": 6,
     "error": ""
    },
    {
@@ -787,7 +787,7 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 418,
+    "count": 416,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1365,
+    "count": 1363,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 529,
+    "count": 528,
     "error": ""
    },
    {
@@ -920,7 +920,7 @@
     "source": "smartrecruiters",
     "slug": "expeditors",
     "company": "Expeditors",
-    "count": 530,
+    "count": 525,
     "error": ""
    },
    {
@@ -1130,7 +1130,7 @@
     "source": "smartrecruiters",
     "slug": "sutherland",
     "company": "Sutherland",
-    "count": 477,
+    "count": 478,
     "error": ""
    },
    {
@@ -1207,7 +1207,7 @@
     "source": "smartrecruiters",
     "slug": "wnsglobalservices144",
     "company": "WNS Global Services",
-    "count": 376,
+    "count": 378,
     "error": ""
    },
    {
@@ -1345,7 +1345,7 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12738,
+   "role keywords not matched": 12730,
    "location not wanted": 514,
    "older than max_age_days": 86,
    "asks for more experience than max_years_experience": 11,
