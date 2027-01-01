@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2027-01-01T12:53:43+00:00",
+  "generated": "2027-01-01T22:18:17+00:00",
   "first_run": false,
-  "total_fetched": 13918,
+  "total_fetched": 13917,
   "boards_ok": 137,
   "boards": [
    {
@@ -885,7 +885,7 @@
     "source": "smartrecruiters",
     "slug": "deloitte6",
     "company": "Deloitte",
-    "count": 190,
+    "count": 189,
     "error": ""
    },
    {
@@ -1345,7 +1345,7 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12730,
+   "role keywords not matched": 12729,
    "location not wanted": 514,
    "older than max_age_days": 86,
    "asks for more experience than max_years_experience": 11,
