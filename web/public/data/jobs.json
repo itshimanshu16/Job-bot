@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "Job Radar",
-  "generated": "2027-01-01T22:18:17+00:00",
+  "generated": "2027-01-02T06:35:19+00:00",
   "first_run": false,
-  "total_fetched": 13917,
+  "total_fetched": 13900,
   "boards_ok": 137,
   "boards": [
    {
@@ -143,7 +143,7 @@
     "source": "greenhouse",
     "slug": "coinbase",
     "company": "Coinbase",
-    "count": 211,
+    "count": 210,
     "error": ""
    },
    {
@@ -787,14 +787,14 @@
     "source": "smartrecruiters",
     "slug": "AveryDennison",
     "company": "Avery Dennison",
-    "count": 416,
+    "count": 415,
     "error": ""
    },
    {
     "source": "smartrecruiters",
     "slug": "BoschGroup",
     "company": "Bosch Group",
-    "count": 3908,
+    "count": 3907,
     "error": ""
    },
    {
@@ -808,7 +808,7 @@
     "source": "smartrecruiters",
     "slug": "HMGroup",
     "company": "H&M Group",
-    "count": 1363,
+    "count": 1364,
     "error": ""
    },
    {
@@ -878,7 +878,7 @@
     "source": "smartrecruiters",
     "slug": "continental",
     "company": "Continental",
-    "count": 528,
+    "count": 527,
     "error": ""
    },
    {
@@ -1046,7 +1046,7 @@
     "source": "smartrecruiters",
     "slug": "nagarro1",
     "company": "Nagarro",
-    "count": 616,
+    "count": 602,
     "error": ""
    },
    {
@@ -1345,11 +1345,11 @@
    }
   ],
   "drops": {
-   "role keywords not matched": 12729,
+   "role keywords not matched": 12712,
    "location not wanted": 514,
+   "excluded title word (e.g. senior/manager)": 567,
    "older than max_age_days": 86,
-   "asks for more experience than max_years_experience": 11,
-   "excluded title word (e.g. senior/manager)": 567
+   "asks for more experience than max_years_experience": 11
   },
   "notes": [],
   "keywords": [
